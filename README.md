@@ -2,7 +2,7 @@
 
 **Provenance-Audited Experimental Database, Anti-Leakage Extrapolation Benchmark, and Eshelby-Inspired Scaling Laws for Metallic Strain Glass Alloys**
 
-**English** | [简体中文](README.zh-CN.md)
+**English** | [简体中文](README.zh-CN.md) | [Full Manuscript (`npj` format)](paper/manuscript.md)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24755429.svg)](https://doi.org/10.5281/zenodo.24755429)
 [![Python 3.12](https://img.shields.io/badge/python-3.12-3776AB.svg)](https://www.python.org/downloads/)
@@ -65,6 +65,8 @@ Key contributions bundled in this repository:
 ```text
 strain-glass-db/
 ├── README.md                    # Overview, visual summary & quick start
+├── README.zh-CN.md              # Chinese homepage
+├── paper/manuscript.md          # Complete technical manuscript formatted for npj Computational Materials
 ├── DATASHEET.md                 # Datasheet for Datasets (scope, provenance, known limitations)
 ├── AUDIT_GUIDE.md               # Independent reproducibility & adversarial audit checklist
 ├── CITATION.cff                 # Machine-readable citation metadata (GitHub / Zenodo)

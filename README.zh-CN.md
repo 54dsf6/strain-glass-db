@@ -2,7 +2,7 @@
 
 **金属应变玻璃合金全溯源实验数据库、防泄漏跨家族外推基准与 Eshelby 局域应力标度律**
 
-[English](README.md) | **简体中文**
+[English](README.md) | **简体中文** | [完整技术论文（npj 体例）](paper/manuscript.md)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24755429.svg)](https://doi.org/10.5281/zenodo.24755429)
 [![Python 3.12](https://img.shields.io/badge/python-3.12-3776AB.svg)](https://www.python.org/downloads/)
@@ -73,6 +73,7 @@
 strain-glass-db/
 ├── README.md                    # 英文主页
 ├── README.zh-CN.md              # 中文主页（本文档）
+├── paper/manuscript.md          # 完整学术论文手稿（按 npj Computational Materials 体例撰写）
 ├── DATASHEET.md                 # 数据集规范说明（Datasheet for Datasets：边界、溯源与局限性）
 ├── AUDIT_GUIDE.md               # 独立复现与对抗性审查清单
 ├── CITATION.cff                 # 机器可读引用元数据（GitHub / Zenodo）
