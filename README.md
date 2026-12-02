@@ -2,6 +2,8 @@
 
 **Provenance-Audited Experimental Database, Anti-Leakage Extrapolation Benchmark, and Eshelby-Inspired Scaling Laws for Metallic Strain Glass Alloys**
 
+**English** | [简体中文](README.zh-CN.md)
+
 [![Python 3.12](https://img.shields.io/badge/python-3.12-3776AB.svg)](https://www.python.org/downloads/)
 [![Code License: MIT](https://img.shields.io/badge/Code-MIT-yellow.svg)](LICENSE)
 [![Data License: CC BY 4.0](https://img.shields.io/badge/Data-CC%20BY%204.0-lightgrey.svg)](LICENSE)
