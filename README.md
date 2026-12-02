@@ -21,13 +21,13 @@ Key contributions bundled in this repository:
 1. **Four-Table Provenance-Audited Database (`data/curated/`)**:
    - **`sources.csv`**: **157 literature records / 156 unique DOIs** (`107 extracted`, `26 excluded_non_exp`, `10 excluded_out_of_scope`, `14 pending`).
    - **`samples.csv`**: **469 validated specimens** across **107 papers**, **9 alloy families**, and **50 unified chemical systems** (`320` Track-1 `point_defect`; `149` Track-2: `53 hybrid`, `50 nanoprecipitate`, `33 cold_work_dislocation`, `13 multicomponent_hea`), with explicit `series_id`, `stg_evidence_tier`, `Ms_branch`, and `Ms_scan_mode`.
-   - **`systems_xc.csv`**: **30 critical-doping MT $\to$ STG series** across **6 alloy families** (`21` Track-1 `core_vf_clean` [noting `XC_007, XC_023, XC_024` use literature-anchored host $M_s$ and `XC_011, XC_012, XC_026` have `Crossover` lower endpoints retaining detectable MT], `27` Track-1 `point_defect`, `3` Track-2), with conservative bracket-covering radii and same-series sample foreign keys.
+   - **`systems_xc.csv`**: **30 critical-doping MT → STG series** across **6 alloy families** (`21` Track-1 `core_vf_clean` [noting `XC_007, XC_023, XC_024` use literature-anchored host *M*<sub>s</sub> and `XC_011, XC_012, XC_026` have `Crossover` lower endpoints retaining detectable MT], `27` Track-1 `point_defect`, `3` Track-2), with conservative bracket-covering radii and same-series sample foreign keys.
    - **`elastocaloric.csv`**: **55 elastocaloric & superelastic hysteresis records** across **26 papers**, stratified by loading mode (`tension`: 32, `compression`: 23).
-2. **Six-Tier Extrapolation Ladder (`fig1`)**: Contrasts a non-grouped baseline (**Random 5-Fold**) against five strict non-nested group holdout axes (**Formula-Grouped**, **True Leave-One-Source [LOGO, zero DOI overlap]**, **LOSO [zero composition overlap]**, **Leave-One-BaseSystem**, and **LOFO [Family]**), showing how composition-only RF collapses from `0.902` ROC-AUC (`Random 5-Fold`) to **`0.439` (`LOFO`)** on `MT vs STG` and from `+0.53` to **`-0.45` $R^2$** on Vogel–Fulcher $T_0$.
+2. **Six-Tier Extrapolation Ladder (`fig1`)**: Contrasts a non-grouped baseline (**Random 5-Fold**) against five strict non-nested group holdout axes (**Formula-Grouped**, **True Leave-One-Source [LOGO, zero DOI overlap]**, **LOSO [zero composition overlap]**, **Leave-One-BaseSystem**, and **LOFO [Family]**), showing how composition-only RF collapses from `0.902` ROC-AUC (`Random 5-Fold`) to **`0.439` (`LOFO`)** on `MT vs STG` and from `+0.53` to **`-0.45` (*R*<sup>2</sup>)** on Vogel–Fulcher *T*<sub>0</sub>.
 3. **Compact Eshelby-Inspired Scaling Laws (`fig2`, `fig3`)**:
-   - Using host $M_s^{\text{host}}/T_m^{\text{host}}$ vs. local elastic stress scale $G_{\text{host}} \cdot \delta r$ (requiring no experimental $|dM_s/dx|$ slope), fixed 2-parameter size-only `Eshelby_Homologous_Size` achieves **LOFO $R^2 = 0.649$, MAE = `1.90 at.%`** on Track-1 ($N=27$; `core_vf_clean N=21`: $R^2 = 0.646$, MAE `1.95`); the 3-law ensemble achieves **LOFO MAE = `1.79 at.%`, $R^2 = 0.682$, Q90 = `3.058 at.%`** with **strict nested outer-fold coverage = `24/27` (88.9%)**, strongly outperforming black-box RF/GBDT LOFO ($R^2 = 0.11\text{–}0.12$).
-   - **Host-Anchored Cross-Family Phase Ranking (`N = 147` explicit `series_id` paths, `0` off-line rows)**: Fixed-threshold $\hat{\xi} = \Delta x / \hat{x}_c \ge 1$ (no sample phase-label classification fit) rescues LOFO `MT vs STG` ROC-AUC from **`0.556`** (composition-only RF) to **`0.874`** (`dx > 0` non-host: **`0.835`**, Macro-F1 **`0.789`**), matching or exceeding the strict equal-input 3-feature supervised `LogReg` (`0.861 / 0.840`, Macro-F1 `0.753`).
-   - Full nested symbolic search selection bias (`5 named: 0.602` vs `20 ordered: 0.602` vs `98 full: 0.339`) and high-$M_s$ leverage sensitivity are transparently tabulated in `results/week3_xc_leverage_sensitivity.csv`.
+   - Using host *M*<sub>s</sub><sup>host</sup>/*T*<sub>m</sub><sup>host</sup> vs. local elastic stress scale *G*<sub>host</sub> · *δr* (requiring no experimental |d*M*<sub>s</sub>/d*x*| slope), fixed 2-parameter size-only `Eshelby_Homologous_Size` achieves **LOFO *R*<sup>2</sup> = `0.649`, MAE = `1.90 at.%`** on Track-1 (*N* = 27; `core_vf_clean` *N* = 21: *R*<sup>2</sup> = `0.646`, MAE `1.95`); the 3-law ensemble achieves **LOFO MAE = `1.79 at.%`, *R*<sup>2</sup> = `0.682`, Q90 = `3.058 at.%`** with **strict nested outer-fold coverage = `24/27` (88.9%)**, strongly outperforming black-box RF/GBDT LOFO (*R*<sup>2</sup> = `0.115–0.148`).
+   - **Host-Anchored Cross-Family Phase Ranking (`N = 147` explicit `series_id` paths, `0` off-line rows)**: Fixed-threshold ξ̂ = Δ*x* / *x̂*<sub>c</sub> ≥ 1 (no sample phase-label classification fit) rescues LOFO `MT vs STG` ROC-AUC from **`0.556`** (composition-only RF) to **`0.874`** (`dx > 0` non-host: **`0.835`**, Macro-F1 **`0.789`**), matching or exceeding the strict equal-input 3-feature supervised `LogReg` (`0.861 / 0.840`, Macro-F1 `0.753`).
+   - Full nested symbolic search selection bias (`5 named: 0.602` vs `20 ordered: 0.602` vs `98 full: 0.339`) and high-*M*<sub>s</sub> leverage sensitivity are transparently tabulated in `results/week3_xc_leverage_sensitivity.csv`.
 4. **SHA-256 Pre-Registered Prospective Blind DMA Benchmark (`v2.10`, `fig6`)**:
    - 4 alloy series with 0 matches in our curated corpus (157 sources) and 0 hits in a 930-work OpenAlex `'strain glass'` query (`BLD_001` `Ti78-xNb22Mox`, `BLD_002` `Ti78-xNb22Fex`, `BLD_003` `Ti42Zr8Ni50-xFex`, `BLD_004` `Ni55-xCuxFe18Ga27`), **24 baseline ingots** (23 distinct melts + at most 1 pre-registered conditional bisecting ingot per series), governed by the checksum-sealed executable reference scorer `src/strainglassdb/blind_scoring.py` and sealed in `results/blind_dma_predictions.json` (SHA-256: `0172a7121badbda44f76b83e39a63dc9ee4634ec2ea25aa35c6a1345d59c2007`).
 
@@ -38,7 +38,7 @@ Key contributions bundled in this repository:
 ### 1. Six-Tier Extrapolation Ladder (Why Random CV Fails Across Alloy Families)
 ![Six-Tier Extrapolation Ladder](results/figures/fig1_leakage_ablation.png)
 
-### 2. Universal Eshelby-Inspired $x_c$ Scaling & Tier-B Diagnostic Consistency
+### 2. Universal Eshelby-Inspired *x*<sub>c</sub> Scaling & Tier-B Diagnostic Consistency
 ![Universal xc Scaling](results/figures/fig2_xc_universal_scaling.png)
 
 ### 3. Host-Anchored Cross-Family LOFO Phase Ranking & Out-of-Fold SHAP
@@ -50,7 +50,7 @@ Key contributions bundled in this repository:
 <details>
 <summary><b>Click to view additional diagnostic figures (Fig. 4: T0 Family Diagnostics & Fig. 5: Mode-Stratified Elastocaloric Trade-offs)</b></summary>
 
-#### Fig. 4 — Vogel–Fulcher $T_0$ Family Separation & Cross-Family Confounding Audit
+#### Fig. 4 — Vogel–Fulcher *T*<sub>0</sub> Family Separation & Cross-Family Confounding Audit
 ![T0 Family Diagnostics](results/figures/fig4_t0_family_diagnostics.png)
 
 #### Fig. 5 — Elastocaloric Operating Windows & Loading-Mode-Stratified Stress Hysteresis

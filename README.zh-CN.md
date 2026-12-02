@@ -22,17 +22,17 @@
 1. **四表关系型全溯源实验数据库（`data/curated/`）**：
    - **`sources.csv`**：**157 条文献记录 / 156 个唯一 DOI**（`107` 篇全文提取、`26` 篇非实验排除、`10` 篇非金属/超范围排除、`14` 篇无本地 PDF 待补）。
    - **`samples.csv`**：**469 条验证样品记录**，覆盖 **107 篇论文、9 个合金家族、50 个统一化学体系**；严格区分 **Track-1 点缺陷机制（`320` 条）** 与 **Track-2 非点缺陷/复合机制（`149` 条：`53 hybrid`、`50 nanoprecipitate`、`33 cold_work_dislocation`、`13 multicomponent_hea`）**，并显式标注 `series_id`、Vogel–Fulcher 证据等级 `stg_evidence_tier`、马氏体转变分支 `Ms_branch` 与升降温测试口径 `Ms_scan_mode`。
-   - **`systems_xc.csv`**：**30 条系统成分掺杂的 MT $\to$ STG 临界浓度 $x_c$ 序列**，覆盖 **6 个合金家族**（`21` 条 Track-1 `core_vf_clean` [其中 `XC_007, XC_023, XC_024` 使用文献锚点宿主 $M_s$，`XC_011, XC_012, XC_026` 下端为保留宏观 MT 的 `Crossover` 样本]、`27` 条 Track-1 `point_defect`、`3` 条 Track-2），包含保守括区覆盖半径与同系列端点外键。
+   - **`systems_xc.csv`**：**30 条系统成分掺杂的 MT → STG 临界浓度 *x*<sub>c</sub> 序列**，覆盖 **6 个合金家族**（`21` 条 Track-1 `core_vf_clean` [其中 `XC_007, XC_023, XC_024` 使用文献锚点宿主 *M*<sub>s</sub>，`XC_011, XC_012, XC_026` 下端为保留宏观 MT 的 `Crossover` 样本]、`27` 条 Track-1 `point_defect`、`3` 条 Track-2），包含保守括区覆盖半径与同系列端点外键。
    - **`elastocaloric.csv`**：**55 条弹热效应与超弹性滞回记录**，覆盖 **26 篇独立文献**，并按加载模式严格分层（拉伸 `tension` 32 条，压缩 `compression` 23 条）。
 
 2. **六级防泄漏外推基准梯队（`fig1`）**：
    - 将常规非分组基线（**Random 5-Fold**）与五类非严格嵌套分组外推轴（**Formula-Grouped**、**真 Leave-One-Source [零 DOI 重叠]**、**LOSO [零成分重叠]**、**Leave-One-BaseSystem**、**LOFO [留一合金家族]**）进行同模型对比。
-   - 定量揭示纯成分随机森林（RF）在 `MT vs STG` 分类上从随机 5 折的 `0.902` ROC-AUC 断崖崩塌至跨家族 LOFO 的 **`0.439`**（低于随机猜测），在 Vogel–Fulcher 冻结温度 $T_0$ 回归上从 `+0.53` 崩塌至 **`-0.45` $R^2$**。
+   - 定量揭示纯成分随机森林（RF）在 `MT vs STG` 分类上从随机 5 折的 `0.902` ROC-AUC 断崖崩塌至跨家族 LOFO 的 **`0.439`**（低于随机猜测），在 Vogel–Fulcher 冻结温度 *T*<sub>0</sub> 回归上从 `+0.53` 崩塌至 **`-0.45` (*R*<sup>2</sup>)**。
 
 3. **紧凑可解释的 Eshelby 局域应力标度律（`fig2`, `fig3`）**：
-   - 仅使用母相热力学相变驱动势 $M_s^{\text{host}}/T_m^{\text{host}}$ 与 Eshelby 局域弹性错配应力尺度 $G_{\text{host}} \cdot \delta r$（无需任何实验斜率 $|dM_s/dx|$），固定的 2 参数纯尺寸标度律 `Eshelby_Homologous_Size` 在 Track-1（$N=27$）6 家族 LOFO 上达到 **$R^2 = 0.649$、MAE = `1.90 at.%`**（`core_vf_clean N=21`：$R^2 = 0.646$、MAE `1.95`）；3-律集成 OOF 达到 **MAE = `1.79 at.%`、$R^2 = 0.682$、Q90 = `3.058 at.%`**，且严格嵌套外折覆盖率达到 **`24/27`（88.9%）**，显著优于黑箱 RF/GBDT 的 LOFO 表现（$R^2 = 0.11\text{–}0.12$）。
-   - **宿主锚定跨家族相界排序（$N = 147$ 条显式 `series_id` 路径样本，0 条偏离路径样本）**：在不拟合任何样本相态标签的前提下，仅用训练家族拟合出的 $x_c$ 标度加上固定无量纲阈值 $\hat{\xi} = \Delta x / \hat{x}_c \ge 1$，即可将跨家族 `MT vs STG` 判别的 LOFO ROC-AUC 从纯成分 RF 的 **`0.556`** 提升至 **`0.874`**（剔除宿主 `dx > 0` 仍达 **`0.835`**，Macro-F1 **`0.789`**），达到或超过严格同输入 3 特征监督逻辑回归（`0.861 / 0.840`，Macro-F1 `0.753`）。
-   - 符号搜索选择偏差（5 命名物理比 `0.602` / 20 有序池 `0.602` / 98 全量搜索 `0.339`）与高 $M_s$ 杠杆敏感性均完整公开于 `results/week3_xc_leverage_sensitivity.csv`。
+   - 仅使用母相热力学相变驱动势 *M*<sub>s</sub><sup>host</sup>/*T*<sub>m</sub><sup>host</sup> 与 Eshelby 局域弹性错配应力尺度 *G*<sub>host</sub> · *δr*（无需任何实验斜率 |d*M*<sub>s</sub>/d*x*|），固定的 2 参数纯尺寸标度律 `Eshelby_Homologous_Size` 在 Track-1（*N* = 27）6 家族 LOFO 上达到 ***R*<sup>2</sup> = `0.649`、MAE = `1.90 at.%`**（`core_vf_clean` *N* = 21：*R*<sup>2</sup> = `0.646`、MAE `1.95`）；3-律集成 OOF 达到 **MAE = `1.79 at.%`、*R*<sup>2</sup> = `0.682`、Q90 = `3.058 at.%`**，且严格嵌套外折覆盖率达到 **`24/27`（88.9%）**，显著优于黑箱 RF/GBDT 的 LOFO 表现（*R*<sup>2</sup> = `0.115–0.148`）。
+   - **宿主锚定跨家族相界排序（*N* = 147 条显式 `series_id` 路径样本，0 条偏离路径样本）**：在不拟合任何样本相态标签的前提下，仅用训练家族拟合出的 *x*<sub>c</sub> 标度加上固定无量纲阈值 ξ̂ = Δ*x* / *x̂*<sub>c</sub> ≥ 1，即可将跨家族 `MT vs STG` 判别的 LOFO ROC-AUC 从纯成分 RF 的 **`0.556`** 提升至 **`0.874`**（剔除宿主 `dx > 0` 仍达 **`0.835`**，Macro-F1 **`0.789`**），达到或超过严格同输入 3 特征监督逻辑回归（`0.861 / 0.840`，Macro-F1 `0.753`）。
+   - 符号搜索选择偏差（5 命名物理比 `0.602` / 20 有序池 `0.602` / 98 全量搜索 `0.339`）与高 *M*<sub>s</sub> 杠杆敏感性均完整公开于 `results/week3_xc_leverage_sensitivity.csv`。
 
 4. **SHA-256 加密预注册的前瞻性盲测 DMA 基准协议（`v2.10`，`fig6`）**：
    - 筛选出 4 组在整理库（157 篇文献）及 OpenAlex 930 篇应变玻璃文献检索中均为 0 命中的无贵金属新体系（`BLD_001` `Ti78-xNb22Mox`、`BLD_002` `Ti78-xNb22Fex`、`BLD_003` `Ti42Zr8Ni50-xFex`、`BLD_004` `Ni55-xCuxFe18Ga27`，共 **24 枚基础锭 / 23 炉独立熔炼**，重点包含未见家族 `Beta-Ti` 同宿主 Mo vs Fe 对比）。
@@ -45,7 +45,7 @@
 ### 图 1 · 六级外推梯队：为什么随机交叉验证在跨合金家族外推时会彻底失效
 ![六级外推梯队](results/figures/fig1_leakage_ablation.png)
 
-### 图 2 · Eshelby 局域应力 $x_c$ 标度律与 Tier-B 热力学斜率诊断一致性检验
+### 图 2 · Eshelby 局域应力 *x*<sub>c</sub> 标度律与 Tier-B 热力学斜率诊断一致性检验
 ![临界浓度标度律](results/figures/fig2_xc_universal_scaling.png)
 
 ### 图 3 · 宿主锚定跨家族（LOFO）相界排序与严格折外 SHAP 特征归因
@@ -57,7 +57,7 @@
 <details>
 <summary><b>点击展开更多诊断图表（图 4：冻结温度 T0 家族分布与混杂诊断；图 5：加载模式分层的弹热与滞回权衡）</b></summary>
 
-#### 图 4 · Vogel–Fulcher 冻结温度 $T_0$ 的跨家族分离与电负性家族混杂审计
+#### 图 4 · Vogel–Fulcher 冻结温度 *T*<sub>0</sub> 的跨家族分离与电负性家族混杂审计
 ![T0家族诊断](results/figures/fig4_t0_family_diagnostics.png)
 
 #### 图 5 · 弹热工作温区与加载模式（拉伸 vs 压缩）分层的应力滞回分布
@@ -136,7 +136,7 @@ uv run python scripts/06_week3_benchmark_and_figures.py
 
 ---
 
-## 快速示例：用冻结的 Eshelby 标度律预测新合金 $x_c$
+## 快速示例：用冻结的 Eshelby 标度律预测新合金 *x*<sub>c</sub>
 
 ```python
 import json
@@ -157,7 +157,7 @@ xc_ens = sum(preds.values()) / len(preds)
 print(f"预测临界浓度 x_c = {xc_ens:.2f} at.%（经验 Q90 误差带：[{max(0.2, xc_ens-3.058):.2f}, {xc_ens+3.058:.2f}] at.%）")
 ```
 
-> **适用范围提示**：上述 $x_c$ 标度律适用于**单相固溶点缺陷单调压制马氏体（Track-1, $dM_s/dx < 0$）**体系；对于纳米析出相主导（如富镍 Ni-Ti-Zr 中的 $\text{Ni}_4\text{Ti}_3$/H-phase）或冷轧位错诱导（Track-2）体系，以及跨全新合金家族的 $T_0$ 精确预测，请先查阅 [`DATASHEET.md`](DATASHEET.md) 第 4 节关于适用边界与杠杆敏感性的透明说明。
+> **适用范围提示**：上述 *x*<sub>c</sub> 标度律适用于**单相固溶点缺陷单调压制马氏体（Track-1, d*M*<sub>s</sub>/d*x* < 0）**体系；对于纳米析出相主导（如富镍 Ni-Ti-Zr 中的 Ni<sub>4</sub>Ti<sub>3</sub>/H-phase）或冷轧位错诱导（Track-2）体系，以及跨全新合金家族的 *T*<sub>0</sub> 精确预测，请先查阅 [`DATASHEET.md`](DATASHEET.md) 第 4 节关于适用边界与杠杆敏感性的透明说明。
 
 ---
 
