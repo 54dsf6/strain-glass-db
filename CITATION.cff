@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use StrainGlassDB, its curated experimental tables, or the Eshelby scaling / blind DMA pre-registration pipeline, please cite this repository and the original primary experimental sources listed in data/curated/sources.csv."
 title: "StrainGlassDB: Provenance-Audited Experimental Database, Anti-Leakage Extrapolation Benchmark, and Eshelby Scaling Laws for Metallic Strain Glass Alloys"
 version: "2.10"
+doi: "10.5281/zenodo.24755429"
 date-released: "2026-12-02"
 license: "MIT"
 type: dataset
