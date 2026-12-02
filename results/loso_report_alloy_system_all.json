@@ -1,0 +1,252 @@
+{
+  "mode": "curated",
+  "group_col": "alloy_system",
+  "track": "all",
+  "phase_classification": [
+    {
+      "model": "LogisticRegression",
+      "n_samples": 469,
+      "n_groups": 50,
+      "macro_f1": 0.195,
+      "balanced_accuracy": 0.2181
+    },
+    {
+      "model": "RandomForest",
+      "n_samples": 469,
+      "n_groups": 50,
+      "macro_f1": 0.2442,
+      "balanced_accuracy": 0.2737
+    },
+    {
+      "model": "GradientBoosting",
+      "n_samples": 469,
+      "n_groups": 50,
+      "macro_f1": 0.2712,
+      "balanced_accuracy": 0.2771
+    }
+  ],
+  "binary_MT_vs_STG": [
+    {
+      "model": "LogisticRegression",
+      "n_samples": 381,
+      "n_groups": 50,
+      "macro_f1": 0.558,
+      "balanced_accuracy": 0.578,
+      "roc_auc": 0.5454
+    },
+    {
+      "model": "RandomForest",
+      "n_samples": 381,
+      "n_groups": 50,
+      "macro_f1": 0.6194,
+      "balanced_accuracy": 0.621,
+      "roc_auc": 0.6966
+    },
+    {
+      "model": "GradientBoosting",
+      "n_samples": 381,
+      "n_groups": 50,
+      "macro_f1": 0.6003,
+      "balanced_accuracy": 0.6012,
+      "roc_auc": 0.6792
+    }
+  ],
+  "T0_regression": [
+    {
+      "model": "Ridge",
+      "n_samples": 141,
+      "n_groups": 45,
+      "loso_mae_K": 50.32,
+      "loso_rmse_K": 67.04,
+      "loso_r2": -0.3622,
+      "spearman_r": 0.3318,
+      "top_shap": {
+        "Tm_mean_K": 24.98858873103998,
+        "ea_std": 23.30235030069886,
+        "delta_chi": 19.710907150892336,
+        "H_mix_kJ_mol": 16.407765539986837,
+        "r_mean_pm": 15.34027254640494
+      }
+    },
+    {
+      "model": "RandomForest",
+      "n_samples": 141,
+      "n_groups": 45,
+      "loso_mae_K": 39.77,
+      "loso_rmse_K": 53.16,
+      "loso_r2": 0.1435,
+      "spearman_r": 0.5278,
+      "top_shap": {
+        "chi_mean": 16.698801200738096,
+        "S_mix_R": 8.544225372208984,
+        "delta_r": 5.724016847641373,
+        "H_mix_kJ_mol": 3.9537435248157937,
+        "ea_std": 3.370713912413772
+      }
+    },
+    {
+      "model": "GradientBoosting",
+      "n_samples": 141,
+      "n_groups": 45,
+      "loso_mae_K": 42.27,
+      "loso_rmse_K": 54.96,
+      "loso_r2": 0.0845,
+      "spearman_r": 0.485,
+      "top_shap": {
+        "chi_mean": 14.701600525791768,
+        "S_mix_R": 10.346208492162932,
+        "delta_r": 5.001751952849574,
+        "ea_std": 4.712282337811124,
+        "ea_mean": 4.705561708598662
+      }
+    }
+  ],
+  "xc_regression": [
+    {
+      "model": "Ridge",
+      "n_series": 30,
+      "n_groups": 27,
+      "loso_mae_atpct": 2.9,
+      "loso_rmse_atpct": 4.354,
+      "loso_r2": 0.2104,
+      "spearman_r": 0.6975,
+      "top_shap": {
+        "host_Ms_over_Tm": 1.996827789683041,
+        "host_G_mean_GPa": 1.7646332155008222,
+        "host_delta_r": 1.254939331354451,
+        "eshelby_r_GPa": 1.0926187679286914,
+        "eshelby_potency_GPa": 1.0905840643316949
+      }
+    },
+    {
+      "model": "RandomForest",
+      "n_series": 30,
+      "n_groups": 27,
+      "loso_mae_atpct": 3.075,
+      "loso_rmse_atpct": 3.886,
+      "loso_r2": 0.371,
+      "spearman_r": 0.5284,
+      "top_shap": {
+        "host_G_mean_GPa": 0.9072474459831897,
+        "host_Ms_over_Tm": 0.7753753748960194,
+        "host_r_mean_pm": 0.5812473461283809,
+        "eshelby_r_GPa": 0.42322918173011836,
+        "eshelby_potency_GPa": 0.40687625368987923
+      }
+    },
+    {
+      "model": "GradientBoosting",
+      "n_series": 30,
+      "n_groups": 27,
+      "loso_mae_atpct": 2.676,
+      "loso_rmse_atpct": 3.578,
+      "loso_r2": 0.4668,
+      "spearman_r": 0.6346,
+      "top_shap": {
+        "host_G_mean_GPa": 1.5792801908394052,
+        "dopant_G_rel_mismatch": 0.7447412005952372,
+        "host_Ms_over_Tm": 0.645640565249837,
+        "eshelby_potency_GPa": 0.6070216317765754,
+        "eshelby_r_GPa": 0.4146398121129336
+      }
+    }
+  ],
+  "xc_symbolic_laws_top8": [
+    {
+      "family": "ratio_2d",
+      "complexity": 5,
+      "features": [
+        "parent_Ms_K",
+        "eshelby_potency_GPa"
+      ],
+      "expression": "xc_at_pct = 0.1891 * parent_Ms_K / (eshelby_potency_GPa + 4.739)",
+      "loso_mae": 2.135405818884226,
+      "loso_rmse": 2.7461430565123126,
+      "loso_r2": 0.6859325517728766
+    },
+    {
+      "family": "ratio_2d",
+      "complexity": 5,
+      "features": [
+        "host_Ms_over_G",
+        "defect_potency_proxy"
+      ],
+      "expression": "xc_at_pct = 0.1676 * host_Ms_over_G / (defect_potency_proxy + 0.06689)",
+      "loso_mae": 2.1483738358268387,
+      "loso_rmse": 2.8189590088723655,
+      "loso_r2": 0.6690562890045866
+    },
+    {
+      "family": "ratio_2d",
+      "complexity": 5,
+      "features": [
+        "host_Ms_over_G",
+        "eshelby_potency_GPa"
+      ],
+      "expression": "xc_at_pct = 7.798 * host_Ms_over_G / (eshelby_potency_GPa + 2.699)",
+      "loso_mae": 2.223205932615075,
+      "loso_rmse": 3.0013588459318714,
+      "loso_r2": 0.624843515471015
+    },
+    {
+      "family": "ratio_2d",
+      "complexity": 5,
+      "features": [
+        "host_Ms_over_Tm",
+        "eshelby_potency_GPa"
+      ],
+      "expression": "xc_at_pct = 336.5 * host_Ms_over_Tm / (eshelby_potency_GPa + 4.743)",
+      "loso_mae": 2.223688399431799,
+      "loso_rmse": 2.8084623833540405,
+      "loso_r2": 0.6715162926553588
+    },
+    {
+      "family": "ratio_2d",
+      "complexity": 5,
+      "features": [
+        "parent_Ms_K",
+        "defect_potency_proxy"
+      ],
+      "expression": "xc_at_pct = 0.003865 * parent_Ms_K / (defect_potency_proxy + 0.1068)",
+      "loso_mae": 2.2731455763314483,
+      "loso_rmse": 2.847541154853367,
+      "loso_r2": 0.662311220735287
+    },
+    {
+      "family": "power_2d",
+      "complexity": 5,
+      "features": [
+        "host_Ms_over_Tm",
+        "eshelby_r_GPa"
+      ],
+      "expression": "xc_at_pct = 39.74 * (host_Ms_over_Tm)^(1.322) * (eshelby_r_GPa)^(-0.313)",
+      "loso_mae": 2.290253554351728,
+      "loso_rmse": 3.2103672947332917,
+      "loso_r2": 0.5707739656601842
+    },
+    {
+      "family": "power_2d",
+      "complexity": 5,
+      "features": [
+        "host_Ms_over_G",
+        "eshelby_potency_GPa"
+      ],
+      "expression": "xc_at_pct = 3.524 * (host_Ms_over_G)^(1.023) * (eshelby_potency_GPa)^(-0.807)",
+      "loso_mae": 2.324030340047238,
+      "loso_rmse": 3.230802172139073,
+      "loso_r2": 0.5652922895257813
+    },
+    {
+      "family": "power_2d",
+      "complexity": 5,
+      "features": [
+        "host_Ms_over_Tm",
+        "dopant_r_rel_mismatch"
+      ],
+      "expression": "xc_at_pct = 13.13 * (host_Ms_over_Tm)^(1.389) * (dopant_r_rel_mismatch)^(-0.293)",
+      "loso_mae": 2.340728368081578,
+      "loso_rmse": 3.23869982167104,
+      "loso_r2": 0.5631644184093392
+    }
+  ]
+}

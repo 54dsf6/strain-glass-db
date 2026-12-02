@@ -1,0 +1,9 @@
+family,complexity,features,expression,loso_mae,loso_rmse,loso_r2
+ratio_2d,5,"('host_Ms_over_Tm', 'eshelby_potency_GPa')",xc_at_pct = 336.5 * host_Ms_over_Tm / (eshelby_potency_GPa + 4.743),2.200057933558007,2.7974536211284167,0.6740864617020277
+ratio_2d,5,"('parent_Ms_K', 'eshelby_r_GPa')",xc_at_pct = 0.136 * parent_Ms_K / (eshelby_r_GPa + 5.77),2.3002270253038315,2.8655343344087583,0.658030129458741
+ratio_2d,5,"('parent_Ms_K', 'eshelby_potency_GPa')",xc_at_pct = 0.1891 * parent_Ms_K / (eshelby_potency_GPa + 4.739),2.3081766460114403,3.0566908021224894,0.6108835140129283
+ratio_2d,5,"('host_Ms_over_Tm', 'eshelby_r_GPa')",xc_at_pct = 239 * host_Ms_over_Tm / (eshelby_r_GPa + 5.7),2.3569525828963784,2.856637331990123,0.6601503508030081
+ratio_2d,5,"('parent_Ms_K', 'defect_potency_proxy')",xc_at_pct = 0.003865 * parent_Ms_K / (defect_potency_proxy + 0.1068),2.3639814381347586,2.9392948127182437,0.6401985514834426
+ratio_2d,5,"('parent_Ms_K', 'dopant_r_rel_mismatch')",xc_at_pct = 0.002523 * parent_Ms_K / (dopant_r_rel_mismatch + 0.1064),2.380620279233594,2.8978376059244186,0.6502765941932294
+ratio_2d,5,"('host_Ms_over_G', 'defect_potency_proxy')",xc_at_pct = 0.1676 * host_Ms_over_G / (defect_potency_proxy + 0.06689),2.4122250378768304,3.1979598967830625,0.5740852921271277
+ratio_2d,5,"('host_Ms_over_Tm', 'dopant_r_rel_mismatch')",xc_at_pct = 4.426 * host_Ms_over_Tm / (dopant_r_rel_mismatch + 0.1058),2.477090397217571,2.9843619527943117,0.6290805559242214

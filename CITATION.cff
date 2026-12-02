@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use StrainGlassDB, its curated experimental tables, or the Eshelby scaling / blind DMA pre-registration pipeline, please cite this repository and the original primary experimental sources listed in data/curated/sources.csv."
+title: "StrainGlassDB: Provenance-Audited Experimental Database, Anti-Leakage Extrapolation Benchmark, and Eshelby Scaling Laws for Metallic Strain Glass Alloys"
+version: "2.10"
+date-released: "2026-12-02"
+license: "MIT"
+type: dataset
+authors:
+  - family-names: "Chen"
+    given-names: "Taoxu"
+repository-code: "https://github.com/54dsf6/strain-glass-db"
+keywords:
+  - "strain glass"
+  - "shape memory alloys"
+  - "martensitic transformation"
+  - "materials informatics"
+  - "symbolic scaling laws"
+  - "Vogel-Fulcher"
+  - "elastocaloric effect"
+  - "anti-leakage cross-validation"
+abstract: >-
+  StrainGlassDB is a provenance-audited, relational experimental database (157 literature
+  records / 156 unique DOIs, 469 alloy samples across 9 families and 50 chemical systems,
+  30 critical-doping MT-to-STG series, and 55 elastocaloric/hysteresis records) paired with
+  a leak-free six-tier extrapolation benchmark, compact Eshelby-inspired local stress-scale
+  scaling laws for critical defect concentration x_c, and a SHA-256 pre-registered blind DMA
+  validation protocol with an executable reference scorer.

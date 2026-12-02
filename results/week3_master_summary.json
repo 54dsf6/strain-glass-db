@@ -1,0 +1,1458 @@
+{
+  "dataset_summary": {
+    "sources_rows": 157,
+    "sources_unique_dois": 156,
+    "sources_extracted": 107,
+    "samples_total": 469,
+    "samples_point_defect": 320,
+    "systems_xc_total": 30,
+    "systems_xc_point_defect": 27,
+    "systems_xc_core_vf_clean": 21,
+    "elastocaloric_total": 55,
+    "h_mix_coverage_min": 1.0
+  },
+  "xc_scaling_and_rescue": {
+    "core_vf_clean": {
+      "n_series": 21,
+      "n_families": 6,
+      "ml_alloy_system": [
+        {
+          "model": "Ridge",
+          "mae": 1.737,
+          "rmse": 2.263,
+          "r2": 0.6902,
+          "spearman_r": 0.758
+        },
+        {
+          "model": "RandomForest",
+          "mae": 2.945,
+          "rmse": 3.339,
+          "r2": 0.3257,
+          "spearman_r": 0.5413
+        },
+        {
+          "model": "GradientBoosting",
+          "mae": 2.658,
+          "rmse": 3.302,
+          "r2": 0.3405,
+          "spearman_r": 0.6409
+        }
+      ],
+      "ml_alloy_family": [
+        {
+          "model": "Ridge",
+          "mae": 2.838,
+          "rmse": 3.464,
+          "r2": 0.2745,
+          "spearman_r": 0.7723
+        },
+        {
+          "model": "RandomForest",
+          "mae": 3.293,
+          "rmse": 3.984,
+          "r2": 0.0399,
+          "spearman_r": 0.3993
+        },
+        {
+          "model": "GradientBoosting",
+          "mae": 2.723,
+          "rmse": 3.423,
+          "r2": 0.2914,
+          "spearman_r": 0.6552
+        }
+      ],
+      "tier_a_laws": {
+        "Eshelby_Homologous_Size": {
+          "alloy_system": {
+            "expression": "xc_at_pct = 260.4 * host_Ms_over_Tm / (eshelby_r_GPa + 7.153)",
+            "mae": 2.002,
+            "rmse": 2.412,
+            "r2": 0.6482,
+            "spearman_r": 0.7677,
+            "full_a": 260.36731,
+            "full_c": 7.15285,
+            "fold_a_mean_std": "261.4 +/- 23.5",
+            "fold_c_mean_std": "7.191 +/- 0.743"
+          },
+          "alloy_family": {
+            "expression": "xc_at_pct = 260.4 * host_Ms_over_Tm / (eshelby_r_GPa + 7.153)",
+            "mae": 1.952,
+            "rmse": 2.421,
+            "r2": 0.6457,
+            "spearman_r": 0.7736,
+            "full_a": 260.36731,
+            "full_c": 7.15285,
+            "fold_a_mean_std": "260.3 +/- 49.1",
+            "fold_c_mean_std": "7.175 +/- 1.53"
+          }
+        },
+        "Eshelby_Homologous_Potency": {
+          "alloy_system": {
+            "expression": "xc_at_pct = 363 * host_Ms_over_Tm / (eshelby_potency_GPa + 6.425)",
+            "mae": 1.926,
+            "rmse": 2.36,
+            "r2": 0.6632,
+            "spearman_r": 0.7638,
+            "full_a": 363.00569,
+            "full_c": 6.42536,
+            "fold_a_mean_std": "364.7 +/- 26.1",
+            "fold_c_mean_std": "6.489 +/- 0.863"
+          },
+          "alloy_family": {
+            "expression": "xc_at_pct = 363 * host_Ms_over_Tm / (eshelby_potency_GPa + 6.425)",
+            "mae": 2.002,
+            "rmse": 2.422,
+            "r2": 0.6453,
+            "spearman_r": 0.7573,
+            "full_a": 363.00569,
+            "full_c": 6.42536,
+            "fold_a_mean_std": "354 +/- 51.2",
+            "fold_c_mean_std": "6.168 +/- 1.5"
+          }
+        },
+        "Eshelby_Ms_Potency": {
+          "alloy_system": {
+            "expression": "xc_at_pct = 0.1581 * parent_Ms_K / (eshelby_potency_GPa + 3.333)",
+            "mae": 1.734,
+            "rmse": 2.353,
+            "r2": 0.6651,
+            "spearman_r": 0.7632,
+            "full_a": 0.15806,
+            "full_c": 3.33345,
+            "fold_a_mean_std": "0.1589 +/- 0.00974",
+            "fold_c_mean_std": "3.391 +/- 0.571"
+          },
+          "alloy_family": {
+            "expression": "xc_at_pct = 0.1581 * parent_Ms_K / (eshelby_potency_GPa + 3.333)",
+            "mae": 1.736,
+            "rmse": 2.413,
+            "r2": 0.648,
+            "spearman_r": 0.7287,
+            "full_a": 0.15806,
+            "full_c": 3.33345,
+            "fold_a_mean_std": "0.1576 +/- 0.0212",
+            "fold_c_mean_std": "3.355 +/- 1.24"
+          }
+        },
+        "Potency_Only": {
+          "alloy_system": {
+            "expression": "xc_at_pct = 0.003739 * parent_Ms_K / (defect_potency_proxy + 0.1069)",
+            "mae": 2.055,
+            "rmse": 2.536,
+            "r2": 0.611,
+            "spearman_r": 0.7736,
+            "full_a": 0.00374,
+            "full_c": 0.10694,
+            "fold_a_mean_std": "0.003756 +/- 0.000261",
+            "fold_c_mean_std": "0.1082 +/- 0.015"
+          },
+          "alloy_family": {
+            "expression": "xc_at_pct = 0.003739 * parent_Ms_K / (defect_potency_proxy + 0.1069)",
+            "mae": 2.284,
+            "rmse": 2.823,
+            "r2": 0.518,
+            "spearman_r": 0.7742,
+            "full_a": 0.00374,
+            "full_c": 0.10694,
+            "fold_a_mean_std": "0.003632 +/- 0.000765",
+            "fold_c_mean_std": "0.1031 +/- 0.0381"
+          }
+        },
+        "Size_Only": {
+          "alloy_system": {
+            "expression": "xc_at_pct = 0.002711 * parent_Ms_K / (dopant_r_rel_mismatch + 0.1283)",
+            "mae": 2.32,
+            "rmse": 2.643,
+            "r2": 0.5776,
+            "spearman_r": 0.7424,
+            "full_a": 0.00271,
+            "full_c": 0.12831,
+            "fold_a_mean_std": "0.002723 +/- 0.000268",
+            "fold_c_mean_std": "0.1291 +/- 0.0158"
+          },
+          "alloy_family": {
+            "expression": "xc_at_pct = 0.002711 * parent_Ms_K / (dopant_r_rel_mismatch + 0.1283)",
+            "mae": 2.268,
+            "rmse": 2.692,
+            "r2": 0.5617,
+            "spearman_r": 0.7332,
+            "full_a": 0.00271,
+            "full_c": 0.12831,
+            "fold_a_mean_std": "0.002706 +/- 0.000592",
+            "fold_c_mean_std": "0.1291 +/- 0.0364"
+          }
+        }
+      },
+      "tier_a_3law_ensemble_lofo": {
+        "mae": 1.792,
+        "rmse": 2.249,
+        "r2": 0.6941,
+        "spearman_r": 0.7762,
+        "oof_q90_abs_err": 2.564
+      },
+      "nested_lofo": {
+        "full_98_search": {
+          "mae": 2.311,
+          "rmse": 2.92,
+          "r2": 0.4843,
+          "selected_per_fold": [
+            {
+              "held_out_group": "Fe-Pd",
+              "selected_family": "ratio_2d",
+              "selected_features": [
+                "host_Ms_over_G",
+                "defect_potency_proxy"
+              ],
+              "inner_mae": 1.7023
+            },
+            {
+              "held_out_group": "Heusler-NiFeGa",
+              "selected_family": "ratio_2d",
+              "selected_features": [
+                "host_Ms_over_G",
+                "defect_potency_proxy"
+              ],
+              "inner_mae": 1.6142
+            },
+            {
+              "held_out_group": "Heusler-NiMnX",
+              "selected_family": "ratio_2d",
+              "selected_features": [
+                "host_Ms_over_Tm",
+                "eshelby_potency_GPa"
+              ],
+              "inner_mae": 1.8615
+            },
+            {
+              "held_out_group": "Other-Metallic",
+              "selected_family": "ratio_2d",
+              "selected_features": [
+                "parent_Ms_K",
+                "eshelby_potency_GPa"
+              ],
+              "inner_mae": 1.7645
+            },
+            {
+              "held_out_group": "Ti-Ni-X",
+              "selected_family": "ratio_2d",
+              "selected_features": [
+                "host_Ms_over_G",
+                "eshelby_potency_GPa"
+              ],
+              "inner_mae": 1.3518
+            },
+            {
+              "held_out_group": "Ti-Pd-X",
+              "selected_family": "ratio_2d",
+              "selected_features": [
+                "parent_Ms_K",
+                "defect_potency_proxy"
+              ],
+              "inner_mae": 1.8963
+            }
+          ]
+        },
+        "ordered_20_ratio_pool": {
+          "mae": 2.283,
+          "rmse": 2.885,
+          "r2": 0.4965
+        },
+        "named_5_physical_ratios": {
+          "mae": 2.283,
+          "rmse": 2.885,
+          "r2": 0.4965,
+          "selected_per_fold": [
+            {
+              "held_out_group": "Fe-Pd",
+              "selected_law": "Eshelby_Ms_Potency",
+              "inner_mae": 1.7327
+            },
+            {
+              "held_out_group": "Heusler-NiFeGa",
+              "selected_law": "Eshelby_Ms_Potency",
+              "inner_mae": 1.6647
+            },
+            {
+              "held_out_group": "Heusler-NiMnX",
+              "selected_law": "Eshelby_Homologous_Potency",
+              "inner_mae": 1.8615
+            },
+            {
+              "held_out_group": "Other-Metallic",
+              "selected_law": "Eshelby_Ms_Potency",
+              "inner_mae": 1.7645
+            },
+            {
+              "held_out_group": "Ti-Ni-X",
+              "selected_law": "Eshelby_Ms_Potency",
+              "inner_mae": 1.935
+            },
+            {
+              "held_out_group": "Ti-Pd-X",
+              "selected_law": "Potency_Only",
+              "inner_mae": 1.8963
+            }
+          ]
+        }
+      },
+      "tier_b_thermodynamic_diagnostic": {
+        "n_series": 19,
+        "q_i_median": 0.598,
+        "q_i_iqr": [
+          0.387,
+          0.781
+        ],
+        "q_i_min_max": [
+          0.138,
+          1.109
+        ],
+        "n_q_gt_1": 2,
+        "alloy_system": {
+          "k_full": 0.5894,
+          "k_fold_mean": 0.5896,
+          "k_fold_std": 0.0149,
+          "mae": 1.853,
+          "rmse": 2.494,
+          "r2": 0.6244,
+          "pearson_r": 0.7978,
+          "spearman_r": 0.8141
+        },
+        "alloy_family": {
+          "k_full": 0.5894,
+          "k_fold_mean": 0.5874,
+          "k_fold_std": 0.0259,
+          "mae": 1.922,
+          "rmse": 2.474,
+          "r2": 0.6303,
+          "pearson_r": 0.7972,
+          "spearman_r": 0.8281
+        }
+      }
+    },
+    "point_defect": {
+      "n_series": 27,
+      "n_families": 6,
+      "ml_alloy_system": [
+        {
+          "model": "Ridge",
+          "mae": 2.746,
+          "rmse": 3.877,
+          "r2": 0.0259,
+          "spearman_r": 0.6671
+        },
+        {
+          "model": "RandomForest",
+          "mae": 2.71,
+          "rmse": 3.266,
+          "r2": 0.3086,
+          "spearman_r": 0.4315
+        },
+        {
+          "model": "GradientBoosting",
+          "mae": 2.698,
+          "rmse": 3.423,
+          "r2": 0.2407,
+          "spearman_r": 0.5
+        }
+      ],
+      "ml_alloy_family": [
+        {
+          "model": "Ridge",
+          "mae": 3.476,
+          "rmse": 4.592,
+          "r2": -0.3662,
+          "spearman_r": 0.679
+        },
+        {
+          "model": "RandomForest",
+          "mae": 3.017,
+          "rmse": 3.696,
+          "r2": 0.115,
+          "spearman_r": 0.448
+        },
+        {
+          "model": "GradientBoosting",
+          "mae": 2.817,
+          "rmse": 3.627,
+          "r2": 0.1477,
+          "spearman_r": 0.4844
+        }
+      ],
+      "tier_a_laws": {
+        "Eshelby_Homologous_Size": {
+          "alloy_system": {
+            "expression": "xc_at_pct = 231.1 * host_Ms_over_Tm / (eshelby_r_GPa + 6.2)",
+            "mae": 1.934,
+            "rmse": 2.313,
+            "r2": 0.6533,
+            "spearman_r": 0.7646,
+            "full_a": 231.12695,
+            "full_c": 6.19979,
+            "fold_a_mean_std": "231.4 +/- 14.8",
+            "fold_c_mean_std": "6.212 +/- 0.465"
+          },
+          "alloy_family": {
+            "expression": "xc_at_pct = 231.1 * host_Ms_over_Tm / (eshelby_r_GPa + 6.2)",
+            "mae": 1.904,
+            "rmse": 2.329,
+            "r2": 0.6486,
+            "spearman_r": 0.7572,
+            "full_a": 231.12695,
+            "full_c": 6.19979,
+            "fold_a_mean_std": "233.1 +/- 41",
+            "fold_c_mean_std": "6.297 +/- 1.32"
+          }
+        },
+        "Eshelby_Homologous_Potency": {
+          "alloy_system": {
+            "expression": "xc_at_pct = 328.6 * host_Ms_over_Tm / (eshelby_potency_GPa + 5.297)",
+            "mae": 1.939,
+            "rmse": 2.358,
+            "r2": 0.6398,
+            "spearman_r": 0.7404,
+            "full_a": 328.5587,
+            "full_c": 5.29695,
+            "fold_a_mean_std": "329.2 +/- 17.2",
+            "fold_c_mean_std": "5.322 +/- 0.562"
+          },
+          "alloy_family": {
+            "expression": "xc_at_pct = 328.6 * host_Ms_over_Tm / (eshelby_potency_GPa + 5.297)",
+            "mae": 1.968,
+            "rmse": 2.368,
+            "r2": 0.6367,
+            "spearman_r": 0.7282,
+            "full_a": 328.5587,
+            "full_c": 5.29695,
+            "fold_a_mean_std": "323.1 +/- 34.1",
+            "fold_c_mean_std": "5.143 +/- 0.906"
+          }
+        },
+        "Eshelby_Ms_Potency": {
+          "alloy_system": {
+            "expression": "xc_at_pct = 0.1537 * parent_Ms_K / (eshelby_potency_GPa + 3.031)",
+            "mae": 1.778,
+            "rmse": 2.368,
+            "r2": 0.6367,
+            "spearman_r": 0.7493,
+            "full_a": 0.15366,
+            "full_c": 3.03073,
+            "fold_a_mean_std": "0.1541 +/- 0.00706",
+            "fold_c_mean_std": "3.059 +/- 0.408"
+          },
+          "alloy_family": {
+            "expression": "xc_at_pct = 0.1537 * parent_Ms_K / (eshelby_potency_GPa + 3.031)",
+            "mae": 1.775,
+            "rmse": 2.405,
+            "r2": 0.6252,
+            "spearman_r": 0.7147,
+            "full_a": 0.15366,
+            "full_c": 3.03073,
+            "fold_a_mean_std": "0.1539 +/- 0.0172",
+            "fold_c_mean_std": "3.085 +/- 1.06"
+          }
+        },
+        "Potency_Only": {
+          "alloy_system": {
+            "expression": "xc_at_pct = 0.003396 * parent_Ms_K / (defect_potency_proxy + 0.08911)",
+            "mae": 2.116,
+            "rmse": 2.575,
+            "r2": 0.5702,
+            "spearman_r": 0.6946,
+            "full_a": 0.0034,
+            "full_c": 0.08911,
+            "fold_a_mean_std": "0.003403 +/- 0.000185",
+            "fold_c_mean_std": "0.08971 +/- 0.0103"
+          },
+          "alloy_family": {
+            "expression": "xc_at_pct = 0.003396 * parent_Ms_K / (defect_potency_proxy + 0.08911)",
+            "mae": 2.281,
+            "rmse": 2.782,
+            "r2": 0.4983,
+            "spearman_r": 0.69,
+            "full_a": 0.0034,
+            "full_c": 0.08911,
+            "fold_a_mean_std": "0.003372 +/- 0.000665",
+            "fold_c_mean_std": "0.08978 +/- 0.0342"
+          }
+        },
+        "Size_Only": {
+          "alloy_system": {
+            "expression": "xc_at_pct = 0.002335 * parent_Ms_K / (dopant_r_rel_mismatch + 0.106)",
+            "mae": 2.218,
+            "rmse": 2.56,
+            "r2": 0.5755,
+            "spearman_r": 0.7444,
+            "full_a": 0.00233,
+            "full_c": 0.10595,
+            "fold_a_mean_std": "0.002338 +/- 0.000167",
+            "fold_c_mean_std": "0.1062 +/- 0.0097"
+          },
+          "alloy_family": {
+            "expression": "xc_at_pct = 0.002335 * parent_Ms_K / (dopant_r_rel_mismatch + 0.106)",
+            "mae": 2.244,
+            "rmse": 2.661,
+            "r2": 0.5412,
+            "spearman_r": 0.7034,
+            "full_a": 0.00233,
+            "full_c": 0.10595,
+            "fold_a_mean_std": "0.002367 +/- 0.000536",
+            "fold_c_mean_std": "0.1092 +/- 0.0341"
+          }
+        }
+      },
+      "tier_a_3law_ensemble_lofo": {
+        "mae": 1.793,
+        "rmse": 2.214,
+        "r2": 0.6822,
+        "spearman_r": 0.7633,
+        "oof_q90_abs_err": 3.058
+      },
+      "nested_lofo": {
+        "full_98_search": {
+          "mae": 2.244,
+          "rmse": 3.194,
+          "r2": 0.3391,
+          "selected_per_fold": [
+            {
+              "held_out_group": "Fe-Pd",
+              "selected_family": "ratio_2d",
+              "selected_features": [
+                "parent_Ms_K",
+                "eshelby_potency_GPa"
+              ],
+              "inner_mae": 1.7932
+            },
+            {
+              "held_out_group": "Heusler-NiFeGa",
+              "selected_family": "ratio_2d",
+              "selected_features": [
+                "parent_Ms_K",
+                "eshelby_potency_GPa"
+              ],
+              "inner_mae": 1.776
+            },
+            {
+              "held_out_group": "Heusler-NiMnX",
+              "selected_family": "ratio_2d",
+              "selected_features": [
+                "host_Ms_over_Tm",
+                "eshelby_potency_GPa"
+              ],
+              "inner_mae": 1.7671
+            },
+            {
+              "held_out_group": "Other-Metallic",
+              "selected_family": "ratio_2d",
+              "selected_features": [
+                "host_Ms_over_G",
+                "defect_potency_proxy"
+              ],
+              "inner_mae": 1.8048
+            },
+            {
+              "held_out_group": "Ti-Ni-X",
+              "selected_family": "power_2d",
+              "selected_features": [
+                "defect_potency_proxy",
+                "eshelby_potency_GPa"
+              ],
+              "inner_mae": 1.4697
+            },
+            {
+              "held_out_group": "Ti-Pd-X",
+              "selected_family": "ratio_2d",
+              "selected_features": [
+                "host_Ms_over_Tm",
+                "eshelby_r_GPa"
+              ],
+              "inner_mae": 1.8529
+            }
+          ]
+        },
+        "ordered_20_ratio_pool": {
+          "mae": 2.062,
+          "rmse": 2.477,
+          "r2": 0.6023
+        },
+        "named_5_physical_ratios": {
+          "mae": 2.062,
+          "rmse": 2.477,
+          "r2": 0.6023,
+          "selected_per_fold": [
+            {
+              "held_out_group": "Fe-Pd",
+              "selected_law": "Eshelby_Ms_Potency",
+              "inner_mae": 1.7932
+            },
+            {
+              "held_out_group": "Heusler-NiFeGa",
+              "selected_law": "Eshelby_Ms_Potency",
+              "inner_mae": 1.776
+            },
+            {
+              "held_out_group": "Heusler-NiMnX",
+              "selected_law": "Eshelby_Homologous_Potency",
+              "inner_mae": 1.7671
+            },
+            {
+              "held_out_group": "Other-Metallic",
+              "selected_law": "Eshelby_Ms_Potency",
+              "inner_mae": 1.8127
+            },
+            {
+              "held_out_group": "Ti-Ni-X",
+              "selected_law": "Eshelby_Homologous_Size",
+              "inner_mae": 1.7825
+            },
+            {
+              "held_out_group": "Ti-Pd-X",
+              "selected_law": "Eshelby_Homologous_Size",
+              "inner_mae": 1.8529
+            }
+          ]
+        }
+      },
+      "tier_b_thermodynamic_diagnostic": {
+        "n_series": 25,
+        "q_i_median": 0.496,
+        "q_i_iqr": [
+          0.373,
+          0.76
+        ],
+        "q_i_min_max": [
+          0.138,
+          1.574
+        ],
+        "n_q_gt_1": 3,
+        "alloy_system": {
+          "k_full": 0.573,
+          "k_fold_mean": 0.573,
+          "k_fold_std": 0.0121,
+          "mae": 1.955,
+          "rmse": 2.568,
+          "r2": 0.5804,
+          "pearson_r": 0.7666,
+          "spearman_r": 0.7905
+        },
+        "alloy_family": {
+          "k_full": 0.573,
+          "k_fold_mean": 0.5706,
+          "k_fold_std": 0.0255,
+          "mae": 2.004,
+          "rmse": 2.574,
+          "r2": 0.5785,
+          "pearson_r": 0.763,
+          "spearman_r": 0.7959
+        }
+      },
+      "lofo_rescue": {
+        "n_samples": 147,
+        "n_non_host": 127,
+        "n_series": 27,
+        "methods": {
+          "Eshelby_Potency_xi (xi>=1)": {
+            "roc_auc": 0.8638,
+            "roc_auc_non_host_dx_gt_0": 0.8218,
+            "macro_f1": 0.7594,
+            "balanced_accuracy": 0.7535,
+            "stg_recall": 0.6129,
+            "mt_specificity": 0.8941,
+            "confusion_matrix_TN_FP_FN_TP": [
+              76,
+              9,
+              24,
+              38
+            ]
+          },
+          "Eshelby_Size_xi (xi>=1)": {
+            "roc_auc": 0.874,
+            "roc_auc_non_host_dx_gt_0": 0.8352,
+            "macro_f1": 0.7886,
+            "balanced_accuracy": 0.7814,
+            "stg_recall": 0.6452,
+            "mt_specificity": 0.9176,
+            "confusion_matrix_TN_FP_FN_TP": [
+              78,
+              7,
+              22,
+              40
+            ]
+          },
+          "ZeroParam_dx_over_Ms": {
+            "roc_auc": 0.829,
+            "roc_auc_non_host_dx_gt_0": 0.7764
+          },
+          "ZeroParam_dx_alone": {
+            "roc_auc": 0.7881,
+            "roc_auc_non_host_dx_gt_0": 0.723
+          },
+          "CompOnly_RF": {
+            "roc_auc": 0.5557,
+            "roc_auc_non_host_dx_gt_0": 0.5491,
+            "macro_f1": 0.5612,
+            "balanced_accuracy": 0.5611,
+            "stg_recall": 0.4516,
+            "mt_specificity": 0.6706,
+            "confusion_matrix_TN_FP_FN_TP": [
+              57,
+              28,
+              34,
+              28
+            ]
+          },
+          "CompOnly_GBDT": {
+            "roc_auc": 0.5981,
+            "roc_auc_non_host_dx_gt_0": 0.598,
+            "macro_f1": 0.4541,
+            "balanced_accuracy": 0.5212,
+            "stg_recall": 0.1129,
+            "mt_specificity": 0.9294,
+            "confusion_matrix_TN_FP_FN_TP": [
+              79,
+              6,
+              55,
+              7
+            ]
+          },
+          "CompOnly_LogReg": {
+            "roc_auc": 0.5731,
+            "roc_auc_non_host_dx_gt_0": 0.5749,
+            "macro_f1": 0.5463,
+            "balanced_accuracy": 0.5502,
+            "stg_recall": 0.371,
+            "mt_specificity": 0.7294,
+            "confusion_matrix_TN_FP_FN_TP": [
+              62,
+              23,
+              39,
+              23
+            ]
+          },
+          "EqualInput_Comp+Ms+dx_RF": {
+            "roc_auc": 0.7834,
+            "roc_auc_non_host_dx_gt_0": 0.7197,
+            "macro_f1": 0.74,
+            "balanced_accuracy": 0.7481,
+            "stg_recall": 0.7903,
+            "mt_specificity": 0.7059,
+            "confusion_matrix_TN_FP_FN_TP": [
+              60,
+              25,
+              13,
+              49
+            ]
+          },
+          "EqualInput_Comp+Ms+dx_GBDT": {
+            "roc_auc": 0.8119,
+            "roc_auc_non_host_dx_gt_0": 0.7723,
+            "macro_f1": 0.731,
+            "balanced_accuracy": 0.7285,
+            "stg_recall": 0.6452,
+            "mt_specificity": 0.8118,
+            "confusion_matrix_TN_FP_FN_TP": [
+              69,
+              16,
+              22,
+              40
+            ]
+          },
+          "EqualInput_Comp+Ms+dx_LogReg": {
+            "roc_auc": 0.6977,
+            "roc_auc_non_host_dx_gt_0": 0.6839,
+            "macro_f1": 0.6667,
+            "balanced_accuracy": 0.6675,
+            "stg_recall": 0.629,
+            "mt_specificity": 0.7059,
+            "confusion_matrix_TN_FP_FN_TP": [
+              60,
+              25,
+              23,
+              39
+            ]
+          },
+          "EqualInput_Physics4_RF": {
+            "roc_auc": 0.8054,
+            "roc_auc_non_host_dx_gt_0": 0.7537,
+            "macro_f1": 0.7405,
+            "balanced_accuracy": 0.7503,
+            "stg_recall": 0.8065,
+            "mt_specificity": 0.6941,
+            "confusion_matrix_TN_FP_FN_TP": [
+              59,
+              26,
+              12,
+              50
+            ]
+          },
+          "EqualInput_Physics4_GBDT": {
+            "roc_auc": 0.8029,
+            "roc_auc_non_host_dx_gt_0": 0.746,
+            "macro_f1": 0.7209,
+            "balanced_accuracy": 0.7348,
+            "stg_recall": 0.8226,
+            "mt_specificity": 0.6471,
+            "confusion_matrix_TN_FP_FN_TP": [
+              55,
+              30,
+              11,
+              51
+            ]
+          },
+          "EqualInput_Physics4_LogReg": {
+            "roc_auc": 0.8207,
+            "roc_auc_non_host_dx_gt_0": 0.802,
+            "macro_f1": 0.7135,
+            "balanced_accuracy": 0.7095,
+            "stg_recall": 0.5484,
+            "mt_specificity": 0.8706,
+            "confusion_matrix_TN_FP_FN_TP": [
+              74,
+              11,
+              28,
+              34
+            ]
+          },
+          "EqualInput_Exact3_SizeFeats_RF": {
+            "roc_auc": 0.8043,
+            "roc_auc_non_host_dx_gt_0": 0.75,
+            "macro_f1": 0.7436,
+            "balanced_accuracy": 0.7453,
+            "stg_recall": 0.7258,
+            "mt_specificity": 0.7647,
+            "confusion_matrix_TN_FP_FN_TP": [
+              65,
+              20,
+              17,
+              45
+            ]
+          },
+          "EqualInput_Exact3_SizeFeats_GBDT": {
+            "roc_auc": 0.8069,
+            "roc_auc_non_host_dx_gt_0": 0.7522,
+            "macro_f1": 0.7135,
+            "balanced_accuracy": 0.713,
+            "stg_recall": 0.6613,
+            "mt_specificity": 0.7647,
+            "confusion_matrix_TN_FP_FN_TP": [
+              65,
+              20,
+              21,
+              41
+            ]
+          },
+          "EqualInput_Exact3_SizeFeats_LogReg": {
+            "roc_auc": 0.8607,
+            "roc_auc_non_host_dx_gt_0": 0.84,
+            "macro_f1": 0.7531,
+            "balanced_accuracy": 0.7476,
+            "stg_recall": 0.6129,
+            "mt_specificity": 0.8824,
+            "confusion_matrix_TN_FP_FN_TP": [
+              75,
+              10,
+              24,
+              38
+            ]
+          }
+        }
+      }
+    },
+    "all": {
+      "n_series": 30,
+      "n_families": 6,
+      "ml_alloy_system": [
+        {
+          "model": "Ridge",
+          "mae": 2.9,
+          "rmse": 4.354,
+          "r2": 0.2104,
+          "spearman_r": 0.6975
+        },
+        {
+          "model": "RandomForest",
+          "mae": 3.075,
+          "rmse": 3.886,
+          "r2": 0.371,
+          "spearman_r": 0.5284
+        },
+        {
+          "model": "GradientBoosting",
+          "mae": 2.676,
+          "rmse": 3.578,
+          "r2": 0.4668,
+          "spearman_r": 0.6346
+        }
+      ],
+      "ml_alloy_family": [
+        {
+          "model": "Ridge",
+          "mae": 3.874,
+          "rmse": 5.319,
+          "r2": -0.1784,
+          "spearman_r": 0.6192
+        },
+        {
+          "model": "RandomForest",
+          "mae": 3.533,
+          "rmse": 4.459,
+          "r2": 0.1719,
+          "spearman_r": 0.5435
+        },
+        {
+          "model": "GradientBoosting",
+          "mae": 2.969,
+          "rmse": 3.998,
+          "r2": 0.3344,
+          "spearman_r": 0.5631
+        }
+      ],
+      "tier_a_laws": {
+        "Eshelby_Homologous_Size": {
+          "alloy_system": {
+            "expression": "xc_at_pct = 239 * host_Ms_over_Tm / (eshelby_r_GPa + 5.7)",
+            "mae": 2.45,
+            "rmse": 2.902,
+            "r2": 0.6492,
+            "spearman_r": 0.7298,
+            "full_a": 239.01891,
+            "full_c": 5.69981,
+            "fold_a_mean_std": "239.8 +/- 15.1",
+            "fold_c_mean_std": "5.729 +/- 0.458"
+          },
+          "alloy_family": {
+            "expression": "xc_at_pct = 239 * host_Ms_over_Tm / (eshelby_r_GPa + 5.7)",
+            "mae": 2.357,
+            "rmse": 2.857,
+            "r2": 0.6602,
+            "spearman_r": 0.7036,
+            "full_a": 239.01891,
+            "full_c": 5.69981,
+            "fold_a_mean_std": "241 +/- 31.4",
+            "fold_c_mean_std": "5.764 +/- 0.736"
+          }
+        },
+        "Eshelby_Homologous_Potency": {
+          "alloy_system": {
+            "expression": "xc_at_pct = 336.5 * host_Ms_over_Tm / (eshelby_potency_GPa + 4.743)",
+            "mae": 2.224,
+            "rmse": 2.808,
+            "r2": 0.6715,
+            "spearman_r": 0.7033,
+            "full_a": 336.46218,
+            "full_c": 4.74306,
+            "fold_a_mean_std": "337.8 +/- 16.9",
+            "fold_c_mean_std": "4.79 +/- 0.486"
+          },
+          "alloy_family": {
+            "expression": "xc_at_pct = 336.5 * host_Ms_over_Tm / (eshelby_potency_GPa + 4.743)",
+            "mae": 2.2,
+            "rmse": 2.797,
+            "r2": 0.6741,
+            "spearman_r": 0.68,
+            "full_a": 336.46218,
+            "full_c": 4.74306,
+            "fold_a_mean_std": "336.4 +/- 28",
+            "fold_c_mean_std": "4.763 +/- 0.52"
+          }
+        },
+        "Eshelby_Ms_Potency": {
+          "alloy_system": {
+            "expression": "xc_at_pct = 0.1891 * parent_Ms_K / (eshelby_potency_GPa + 4.739)",
+            "mae": 2.135,
+            "rmse": 2.746,
+            "r2": 0.6859,
+            "spearman_r": 0.7064,
+            "full_a": 0.18908,
+            "full_c": 4.73915,
+            "fold_a_mean_std": "0.1892 +/- 0.00851",
+            "fold_c_mean_std": "4.737 +/- 0.395"
+          },
+          "alloy_family": {
+            "expression": "xc_at_pct = 0.1891 * parent_Ms_K / (eshelby_potency_GPa + 4.739)",
+            "mae": 2.308,
+            "rmse": 3.057,
+            "r2": 0.6109,
+            "spearman_r": 0.6777,
+            "full_a": 0.18908,
+            "full_c": 4.73915,
+            "fold_a_mean_std": "0.1875 +/- 0.0297",
+            "fold_c_mean_std": "4.571 +/- 1.6"
+          }
+        },
+        "Potency_Only": {
+          "alloy_system": {
+            "expression": "xc_at_pct = 0.003865 * parent_Ms_K / (defect_potency_proxy + 0.1068)",
+            "mae": 2.273,
+            "rmse": 2.848,
+            "r2": 0.6623,
+            "spearman_r": 0.6641,
+            "full_a": 0.00387,
+            "full_c": 0.10681,
+            "fold_a_mean_std": "0.003868 +/- 0.000176",
+            "fold_c_mean_std": "0.1069 +/- 0.00771"
+          },
+          "alloy_family": {
+            "expression": "xc_at_pct = 0.003865 * parent_Ms_K / (defect_potency_proxy + 0.1068)",
+            "mae": 2.364,
+            "rmse": 2.939,
+            "r2": 0.6402,
+            "spearman_r": 0.6726,
+            "full_a": 0.00387,
+            "full_c": 0.10681,
+            "fold_a_mean_std": "0.003796 +/- 0.000549",
+            "fold_c_mean_std": "0.1029 +/- 0.0266"
+          }
+        },
+        "Size_Only": {
+          "alloy_system": {
+            "expression": "xc_at_pct = 0.002523 * parent_Ms_K / (dopant_r_rel_mismatch + 0.1064)",
+            "mae": 2.482,
+            "rmse": 2.892,
+            "r2": 0.6516,
+            "spearman_r": 0.7229,
+            "full_a": 0.00252,
+            "full_c": 0.1064,
+            "fold_a_mean_std": "0.002529 +/- 0.000152",
+            "fold_c_mean_std": "0.1068 +/- 0.00749"
+          },
+          "alloy_family": {
+            "expression": "xc_at_pct = 0.002523 * parent_Ms_K / (dopant_r_rel_mismatch + 0.1064)",
+            "mae": 2.381,
+            "rmse": 2.898,
+            "r2": 0.6503,
+            "spearman_r": 0.7093,
+            "full_a": 0.00252,
+            "full_c": 0.1064,
+            "fold_a_mean_std": "0.002522 +/- 0.000413",
+            "fold_c_mean_std": "0.1062 +/- 0.0215"
+          }
+        }
+      },
+      "tier_a_3law_ensemble_lofo": {
+        "mae": 2.0,
+        "rmse": 2.64,
+        "r2": 0.7098,
+        "spearman_r": 0.7178,
+        "oof_q90_abs_err": 4.07
+      },
+      "nested_lofo": {
+        "full_98_search": {
+          "mae": 2.955,
+          "rmse": 3.776,
+          "r2": 0.4063,
+          "selected_per_fold": [
+            {
+              "held_out_group": "Fe-Pd",
+              "selected_family": "ratio_2d",
+              "selected_features": [
+                "host_Ms_over_Tm",
+                "eshelby_potency_GPa"
+              ],
+              "inner_mae": 2.2212
+            },
+            {
+              "held_out_group": "Heusler-NiFeGa",
+              "selected_family": "ratio_2d",
+              "selected_features": [
+                "parent_Ms_K",
+                "eshelby_potency_GPa"
+              ],
+              "inner_mae": 2.2061
+            },
+            {
+              "held_out_group": "Heusler-NiMnX",
+              "selected_family": "ratio_2d",
+              "selected_features": [
+                "host_Ms_over_Tm",
+                "eshelby_potency_GPa"
+              ],
+              "inner_mae": 2.0915
+            },
+            {
+              "held_out_group": "Other-Metallic",
+              "selected_family": "ratio_2d",
+              "selected_features": [
+                "host_Ms_over_Tm",
+                "eshelby_potency_GPa"
+              ],
+              "inner_mae": 2.2594
+            },
+            {
+              "held_out_group": "Ti-Ni-X",
+              "selected_family": "power_2d",
+              "selected_features": [
+                "defect_potency_proxy",
+                "eshelby_potency_GPa"
+              ],
+              "inner_mae": 1.4697
+            },
+            {
+              "held_out_group": "Ti-Pd-X",
+              "selected_family": "linear_2d",
+              "selected_features": [
+                "parent_Ms_K",
+                "eshelby_r_GPa"
+              ],
+              "inner_mae": 2.3835
+            }
+          ]
+        },
+        "ordered_20_ratio_pool": {
+          "mae": 2.551,
+          "rmse": 3.003,
+          "r2": 0.6243
+        },
+        "named_5_physical_ratios": {
+          "mae": 2.551,
+          "rmse": 3.003,
+          "r2": 0.6243,
+          "selected_per_fold": [
+            {
+              "held_out_group": "Fe-Pd",
+              "selected_law": "Eshelby_Homologous_Potency",
+              "inner_mae": 2.2212
+            },
+            {
+              "held_out_group": "Heusler-NiFeGa",
+              "selected_law": "Eshelby_Ms_Potency",
+              "inner_mae": 2.2061
+            },
+            {
+              "held_out_group": "Heusler-NiMnX",
+              "selected_law": "Eshelby_Homologous_Potency",
+              "inner_mae": 2.0915
+            },
+            {
+              "held_out_group": "Other-Metallic",
+              "selected_law": "Eshelby_Homologous_Potency",
+              "inner_mae": 2.2594
+            },
+            {
+              "held_out_group": "Ti-Ni-X",
+              "selected_law": "Eshelby_Homologous_Size",
+              "inner_mae": 1.7825
+            },
+            {
+              "held_out_group": "Ti-Pd-X",
+              "selected_law": "Eshelby_Homologous_Size",
+              "inner_mae": 2.4569
+            }
+          ]
+        }
+      },
+      "tier_b_thermodynamic_diagnostic": {
+        "n_series": 28,
+        "q_i_median": 0.508,
+        "q_i_iqr": [
+          0.392,
+          0.764
+        ],
+        "q_i_min_max": [
+          0.138,
+          1.574
+        ],
+        "n_q_gt_1": 3,
+        "alloy_system": {
+          "k_full": 0.6,
+          "k_fold_mean": 0.5999,
+          "k_fold_std": 0.011,
+          "mae": 2.042,
+          "rmse": 2.715,
+          "r2": 0.6979,
+          "pearson_r": 0.8355,
+          "spearman_r": 0.8335
+        },
+        "alloy_family": {
+          "k_full": 0.6,
+          "k_fold_mean": 0.5983,
+          "k_fold_std": 0.0127,
+          "mae": 2.007,
+          "rmse": 2.606,
+          "r2": 0.7218,
+          "pearson_r": 0.85,
+          "spearman_r": 0.8463
+        }
+      },
+      "lofo_rescue": {
+        "n_samples": 164,
+        "n_non_host": 141,
+        "n_series": 30,
+        "methods": {
+          "Eshelby_Potency_xi (xi>=1)": {
+            "roc_auc": 0.8287,
+            "roc_auc_non_host_dx_gt_0": 0.7776,
+            "macro_f1": 0.7177,
+            "balanced_accuracy": 0.7112,
+            "stg_recall": 0.5625,
+            "mt_specificity": 0.86,
+            "confusion_matrix_TN_FP_FN_TP": [
+              86,
+              14,
+              28,
+              36
+            ]
+          },
+          "Eshelby_Size_xi (xi>=1)": {
+            "roc_auc": 0.8375,
+            "roc_auc_non_host_dx_gt_0": 0.789,
+            "macro_f1": 0.7072,
+            "balanced_accuracy": 0.7006,
+            "stg_recall": 0.5312,
+            "mt_specificity": 0.87,
+            "confusion_matrix_TN_FP_FN_TP": [
+              87,
+              13,
+              30,
+              34
+            ]
+          },
+          "ZeroParam_dx_over_Ms": {
+            "roc_auc": 0.8116,
+            "roc_auc_non_host_dx_gt_0": 0.7553
+          },
+          "ZeroParam_dx_alone": {
+            "roc_auc": 0.7635,
+            "roc_auc_non_host_dx_gt_0": 0.6929
+          },
+          "CompOnly_RF": {
+            "roc_auc": 0.5314,
+            "roc_auc_non_host_dx_gt_0": 0.5171,
+            "macro_f1": 0.5282,
+            "balanced_accuracy": 0.5281,
+            "stg_recall": 0.4062,
+            "mt_specificity": 0.65,
+            "confusion_matrix_TN_FP_FN_TP": [
+              65,
+              35,
+              38,
+              26
+            ]
+          },
+          "CompOnly_GBDT": {
+            "roc_auc": 0.4935,
+            "roc_auc_non_host_dx_gt_0": 0.4865,
+            "macro_f1": 0.4791,
+            "balanced_accuracy": 0.4813,
+            "stg_recall": 0.3125,
+            "mt_specificity": 0.65,
+            "confusion_matrix_TN_FP_FN_TP": [
+              65,
+              35,
+              44,
+              20
+            ]
+          },
+          "CompOnly_LogReg": {
+            "roc_auc": 0.5211,
+            "roc_auc_non_host_dx_gt_0": 0.5,
+            "macro_f1": 0.4891,
+            "balanced_accuracy": 0.4934,
+            "stg_recall": 0.2969,
+            "mt_specificity": 0.69,
+            "confusion_matrix_TN_FP_FN_TP": [
+              69,
+              31,
+              45,
+              19
+            ]
+          },
+          "EqualInput_Comp+Ms+dx_RF": {
+            "roc_auc": 0.7404,
+            "roc_auc_non_host_dx_gt_0": 0.6704,
+            "macro_f1": 0.6846,
+            "balanced_accuracy": 0.6881,
+            "stg_recall": 0.6562,
+            "mt_specificity": 0.72,
+            "confusion_matrix_TN_FP_FN_TP": [
+              72,
+              28,
+              22,
+              42
+            ]
+          },
+          "EqualInput_Comp+Ms+dx_GBDT": {
+            "roc_auc": 0.7456,
+            "roc_auc_non_host_dx_gt_0": 0.6926,
+            "macro_f1": 0.7073,
+            "balanced_accuracy": 0.7047,
+            "stg_recall": 0.6094,
+            "mt_specificity": 0.8,
+            "confusion_matrix_TN_FP_FN_TP": [
+              80,
+              20,
+              25,
+              39
+            ]
+          },
+          "EqualInput_Comp+Ms+dx_LogReg": {
+            "roc_auc": 0.6537,
+            "roc_auc_non_host_dx_gt_0": 0.6278,
+            "macro_f1": 0.6467,
+            "balanced_accuracy": 0.6497,
+            "stg_recall": 0.6094,
+            "mt_specificity": 0.69,
+            "confusion_matrix_TN_FP_FN_TP": [
+              69,
+              31,
+              25,
+              39
+            ]
+          },
+          "EqualInput_Physics4_RF": {
+            "roc_auc": 0.7815,
+            "roc_auc_non_host_dx_gt_0": 0.7233,
+            "macro_f1": 0.7103,
+            "balanced_accuracy": 0.7256,
+            "stg_recall": 0.7812,
+            "mt_specificity": 0.67,
+            "confusion_matrix_TN_FP_FN_TP": [
+              67,
+              33,
+              14,
+              50
+            ]
+          },
+          "EqualInput_Physics4_GBDT": {
+            "roc_auc": 0.7622,
+            "roc_auc_non_host_dx_gt_0": 0.6914,
+            "macro_f1": 0.6848,
+            "balanced_accuracy": 0.6972,
+            "stg_recall": 0.7344,
+            "mt_specificity": 0.66,
+            "confusion_matrix_TN_FP_FN_TP": [
+              66,
+              34,
+              17,
+              47
+            ]
+          },
+          "EqualInput_Physics4_LogReg": {
+            "roc_auc": 0.7483,
+            "roc_auc_non_host_dx_gt_0": 0.7214,
+            "macro_f1": 0.6719,
+            "balanced_accuracy": 0.6678,
+            "stg_recall": 0.5156,
+            "mt_specificity": 0.82,
+            "confusion_matrix_TN_FP_FN_TP": [
+              82,
+              18,
+              31,
+              33
+            ]
+          },
+          "EqualInput_Exact3_SizeFeats_RF": {
+            "roc_auc": 0.7708,
+            "roc_auc_non_host_dx_gt_0": 0.7068,
+            "macro_f1": 0.7168,
+            "balanced_accuracy": 0.7216,
+            "stg_recall": 0.7031,
+            "mt_specificity": 0.74,
+            "confusion_matrix_TN_FP_FN_TP": [
+              74,
+              26,
+              19,
+              45
+            ]
+          },
+          "EqualInput_Exact3_SizeFeats_GBDT": {
+            "roc_auc": 0.7772,
+            "roc_auc_non_host_dx_gt_0": 0.7125,
+            "macro_f1": 0.6916,
+            "balanced_accuracy": 0.6959,
+            "stg_recall": 0.6719,
+            "mt_specificity": 0.72,
+            "confusion_matrix_TN_FP_FN_TP": [
+              72,
+              28,
+              21,
+              43
+            ]
+          },
+          "EqualInput_Exact3_SizeFeats_LogReg": {
+            "roc_auc": 0.7828,
+            "roc_auc_non_host_dx_gt_0": 0.7502,
+            "macro_f1": 0.6639,
+            "balanced_accuracy": 0.66,
+            "stg_recall": 0.5,
+            "mt_specificity": 0.82,
+            "confusion_matrix_TN_FP_FN_TP": [
+              82,
+              18,
+              32,
+              32
+            ]
+          }
+        }
+      }
+    }
+  },
+  "lofo_shap_association": [
+    {
+      "feature": "host_delta_r",
+      "lofo_mean_abs_shap": 0.8722,
+      "lofo_shap_spearman": -0.646,
+      "direction": "-"
+    },
+    {
+      "feature": "host_G_mean_GPa",
+      "lofo_mean_abs_shap": 0.76,
+      "lofo_shap_spearman": -0.9363,
+      "direction": "-"
+    },
+    {
+      "feature": "eshelby_potency_GPa",
+      "lofo_mean_abs_shap": 0.5936,
+      "lofo_shap_spearman": -0.896,
+      "direction": "-"
+    },
+    {
+      "feature": "host_Ms_over_Tm",
+      "lofo_mean_abs_shap": 0.5122,
+      "lofo_shap_spearman": 0.76,
+      "direction": "+"
+    },
+    {
+      "feature": "dopant_G_rel_mismatch",
+      "lofo_mean_abs_shap": 0.4194,
+      "lofo_shap_spearman": -0.7928,
+      "direction": "-"
+    },
+    {
+      "feature": "parent_Ms_K",
+      "lofo_mean_abs_shap": 0.3361,
+      "lofo_shap_spearman": 0.292,
+      "direction": "+"
+    },
+    {
+      "feature": "eshelby_r_GPa",
+      "lofo_mean_abs_shap": 0.2521,
+      "lofo_shap_spearman": -0.5445,
+      "direction": "-"
+    },
+    {
+      "feature": "defect_potency_proxy",
+      "lofo_mean_abs_shap": 0.1599,
+      "lofo_shap_spearman": -0.2815,
+      "direction": "-"
+    },
+    {
+      "feature": "dopant_r_rel_mismatch",
+      "lofo_mean_abs_shap": 0.1319,
+      "lofo_shap_spearman": -0.7356,
+      "direction": "-"
+    },
+    {
+      "feature": "dopant_ea_abs_diff",
+      "lofo_mean_abs_shap": 0.1129,
+      "lofo_shap_spearman": 0.1532,
+      "direction": "+"
+    }
+  ],
+  "figures": [
+    "results/figures/fig1_leakage_ablation.png",
+    "results/figures/fig2_xc_universal_scaling.png",
+    "results/figures/fig3_lofo_rescue_and_shap.png",
+    "results/figures/fig4_t0_family_diagnostics.png",
+    "results/figures/fig5_elastocaloric_tradeoff.png"
+  ]
+}

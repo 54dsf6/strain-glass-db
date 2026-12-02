@@ -1,0 +1,1 @@
+Notified user on 2026-12-02 to check OpenAlex terms at https://help.openalex.org/ and always verify the license of papers retrieved via literature-search-openalex before redistribution or reuse.

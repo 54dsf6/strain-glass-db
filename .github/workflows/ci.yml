@@ -1,0 +1,46 @@
+name: StrainGlassDB CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+
+      - name: Install dependencies
+        run: uv sync --frozen --python 3.12
+
+      - name: Validate curated database schema, physics, and FK integrity
+        run: uv run python scripts/03_validate_db.py
+
+      - name: Verify blind DMA SHA-256 cryptographic seal (read-only / no-tmp safe)
+        env:
+          MPLCONFIGDIR: /nonexistent
+        run: uv run python scripts/07_freeze_blind_predictions.py --verify
+
+      - name: Run full pytest suite (headless read-only safe)
+        env:
+          MPLCONFIGDIR: /nonexistent
+        run: uv run pytest -v --capture=sys -p no:cacheprovider
+
+      - name: Verify zero local path leaks in tracked files
+        run: |
+          if git grep -nE "/Users/[A-Za-z0-9._-]+|/home/[A-Za-z0-9._-]+|C:\\\\Users\\\\" -- ':!scripts/08_build_review_bundle.py' ':!.github/workflows/ci.yml'; then
+            echo "ERROR: Local absolute path leak detected!"
+            exit 1
+          fi
+          echo "PASS: Zero local path leaks detected."

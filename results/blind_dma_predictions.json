@@ -1,0 +1,1197 @@
+{
+  "authoritative_executable_scorer": "src/strainglassdb/blind_scoring.py (evaluate_stage0_gate & score_blind_series)",
+  "blind_series": [
+    {
+      "T0_expectation": {
+        "estimated_T0_at_xc_K": 163.1,
+        "expected_T0_window_K": [
+          125.7,
+          255.1
+        ],
+        "recommended_dma_scan_K": [
+          100.0,
+          450.0
+        ]
+      },
+      "alloy_family": "Beta-Ti",
+      "alloy_system": "Ti-Nb-Mo",
+      "blind_id": "BLD_001",
+      "descriptors": {
+        "defect_potency_proxy": 0.13575,
+        "dopant_G_rel_mismatch": 1.72727,
+        "dopant_ea_abs_diff": 2.0,
+        "dopant_r_rel_mismatch": 0.06772,
+        "eshelby_potency_GPa": 5.794,
+        "eshelby_r_GPa": 2.8901,
+        "host_G_mean_GPa": 42.68,
+        "host_Ms_over_Tm": 0.16045,
+        "host_Tm_mean_K": 2118.98,
+        "host_chi_mean": 1.5532,
+        "host_delta_r": 0.0094
+      },
+      "dopant_species": "Mo",
+      "extrapolation_type": "unseen_alloy_family_continuous_bcc",
+      "falsifiability_check": {
+        "adjacent_interval_verdicts": [
+          {
+            "interval": [
+              0.0,
+              1.5
+            ],
+            "nominal_verdict": "left_censored_falsification"
+          },
+          {
+            "interval": [
+              1.5,
+              3.5
+            ],
+            "nominal_verdict": "strong_confirmation"
+          },
+          {
+            "interval": [
+              3.5,
+              5.5
+            ],
+            "nominal_verdict": "strong_confirmation"
+          },
+          {
+            "interval": [
+              5.5,
+              8.5
+            ],
+            "nominal_verdict": "strong_confirmation"
+          },
+          {
+            "interval": [
+              8.5,
+              11.0
+            ],
+            "nominal_verdict": "high_side_falsification"
+          }
+        ],
+        "approx_display_max_host_Ms_nominal_grid_K": 355.5,
+        "approx_display_note": "Informative 2-decimal display only; authoritative Stage-0 gating ALWAYS evaluates exact x_5 > kappa_frozen * Ms_host_exp + 3.058 + 0.30 via evaluate_stage0_gate().",
+        "eds_composition_margin_at_pct": 0.3,
+        "left_censored_x1_falsifies": true,
+        "max_preregistered_x6_at_pct": 15.0,
+        "right_censored_all_mt_falsifies": true,
+        "top_interval_lower_at_pct": 8.5,
+        "top_interval_strictly_exceeds_xc_plus_q90_plus_margin": true,
+        "x_max_at_pct": 11.0
+      },
+      "host_Ms_nominal_K": 340.0,
+      "host_Ms_nominal_basis": "Standard zero-stress Ti-(100-y)Nby alpha'' Ms trend (~335–345 K); re-anchored via measured x=0 ingot DSC Ms_host_exp.",
+      "host_formula": "Ti78Nb22",
+      "ingot_matrix": [
+        {
+          "composition_features": {
+            "B_mean_GPa": 123.2,
+            "G_mean_GPa": 42.68,
+            "H_mix_coverage": 1.0,
+            "H_mix_kJ_mol": 1.3728,
+            "Omega_param": 6.7622,
+            "S_mix_R": 0.5269,
+            "Tm_mean_K": 2118.98,
+            "chi_mean": 1.5532,
+            "delta_G": 0.0582,
+            "delta_chi": 0.0249,
+            "delta_r": 0.0094,
+            "ea_mean": 4.22,
+            "ea_std": 0.4142,
+            "mass_mean_u": 57.7788,
+            "n_elements": 2.0,
+            "r_mean_pm": 145.474
+          },
+          "expected_signature": "First-order DSC MT peak + freq-indep DMA E' dip; measures Ms_host_exp for conditional xc_cond.",
+          "formula_raw": "Ti78Nb22",
+          "ingot_id": "BLD_001_I1",
+          "predicted_phase_class": "Host_MT",
+          "x_at_pct": 0.0,
+          "xi_nominal": 0.0
+        },
+        {
+          "composition_features": {
+            "B_mean_GPa": 125.0,
+            "G_mean_GPa": 43.82,
+            "H_mix_coverage": 1.0,
+            "H_mix_kJ_mol": 1.0836,
+            "Omega_param": 9.8382,
+            "S_mix_R": 0.601,
+            "Tm_mean_K": 2133.305,
+            "chi_mean": 1.5625,
+            "delta_G": 0.2219,
+            "delta_chi": 0.0778,
+            "delta_r": 0.0121,
+            "ea_mean": 4.25,
+            "ea_std": 0.4664,
+            "mass_mean_u": 58.5,
+            "n_elements": 3.0,
+            "r_mean_pm": 145.3255
+          },
+          "expected_signature": "Distinct first-order DSC MT peak (depressed relative to x=0) and freq-indep DMA anomaly.",
+          "formula_raw": "Ti76.5Nb22Mo1.5",
+          "ingot_id": "BLD_001_I2",
+          "predicted_phase_class": "MT",
+          "x_at_pct": 1.5,
+          "xi_nominal": 0.305
+        },
+        {
+          "composition_features": {
+            "B_mean_GPa": 127.4,
+            "G_mean_GPa": 45.34,
+            "H_mix_coverage": 1.0,
+            "H_mix_kJ_mol": 0.7092,
+            "Omega_param": 16.9006,
+            "S_mix_R": 0.6697,
+            "Tm_mean_K": 2152.405,
+            "chi_mean": 1.5749,
+            "delta_G": 0.3183,
+            "delta_chi": 0.1141,
+            "delta_r": 0.0149,
+            "ea_mean": 4.29,
+            "ea_std": 0.5253,
+            "mass_mean_u": 59.4616,
+            "n_elements": 3.0,
+            "r_mean_pm": 145.1275
+          },
+          "expected_signature": "Weakened/broadened MT peak or incipient STG crossover.",
+          "formula_raw": "Ti74.5Nb22Mo3.5",
+          "ingot_id": "BLD_001_I3",
+          "predicted_phase_class": "MT_or_Crossover",
+          "x_at_pct": 3.5,
+          "xi_nominal": 0.712
+        },
+        {
+          "composition_features": {
+            "B_mean_GPa": 129.8,
+            "G_mean_GPa": 46.86,
+            "H_mix_coverage": 1.0,
+            "H_mix_kJ_mol": 0.3476,
+            "Omega_param": 26.2077,
+            "S_mix_R": 0.7258,
+            "Tm_mean_K": 2171.505,
+            "chi_mean": 1.5873,
+            "delta_G": 0.3802,
+            "delta_chi": 0.1403,
+            "delta_r": 0.0171,
+            "ea_mean": 4.33,
+            "ea_std": 0.5754,
+            "mass_mean_u": 60.4232,
+            "n_elements": 3.0,
+            "r_mean_pm": 144.9295
+          },
+          "expected_signature": "Near-critical M/STG boundary: suppressed DSC peak; emergence of VF DMA dispersion.",
+          "formula_raw": "Ti72.5Nb22Mo5.5",
+          "ingot_id": "BLD_001_I4",
+          "predicted_phase_class": "Boundary_Crossover_or_STG",
+          "x_at_pct": 5.5,
+          "xi_nominal": 1.118
+        },
+        {
+          "composition_features": {
+            "B_mean_GPa": 133.4,
+            "G_mean_GPa": 49.14,
+            "H_mix_coverage": 1.0,
+            "H_mix_kJ_mol": -0.1708,
+            "Omega_param": 29.1048,
+            "S_mix_R": 0.7955,
+            "Tm_mean_K": 2200.155,
+            "chi_mean": 1.6059,
+            "delta_G": 0.4423,
+            "delta_chi": 0.1707,
+            "delta_r": 0.0199,
+            "ea_mean": 4.39,
+            "ea_std": 0.6387,
+            "mass_mean_u": 61.8656,
+            "n_elements": 3.0,
+            "r_mean_pm": 144.6325
+          },
+          "expected_signature": "High-x falsification probe (> kappa*Ms_nom + 3.058 + 0.30): expected pure STG; contributes to high-side bracketed or right-censored falsification ONLY when no lower-x primary MT->VF-STG crossing has occurred (see Section 4 non-monotonic MT re-entry precedence).",
+          "formula_raw": "Ti69.5Nb22Mo8.5",
+          "ingot_id": "BLD_001_I5",
+          "predicted_phase_class": "STG_Falsification_Probe",
+          "x_at_pct": 8.5,
+          "xi_nominal": 1.728
+        },
+        {
+          "composition_features": {
+            "B_mean_GPa": 136.4,
+            "G_mean_GPa": 51.04,
+            "H_mix_coverage": 1.0,
+            "H_mix_kJ_mol": -0.5808,
+            "Omega_param": 26.8787,
+            "S_mix_R": 0.8442,
+            "Tm_mean_K": 2224.03,
+            "chi_mean": 1.6214,
+            "delta_G": 0.4774,
+            "delta_chi": 0.1909,
+            "delta_r": 0.0218,
+            "ea_mean": 4.44,
+            "ea_std": 0.6829,
+            "mass_mean_u": 63.0676,
+            "n_elements": 3.0,
+            "r_mean_pm": 144.385
+          },
+          "expected_signature": "High-x falsification probe (> kappa*Ms_nom + 3.058 + 0.30): expected pure STG; contributes to high-side bracketed or right-censored falsification ONLY when no lower-x primary MT->VF-STG crossing has occurred (see Section 4 non-monotonic MT re-entry precedence).",
+          "formula_raw": "Ti67Nb22Mo11",
+          "ingot_id": "BLD_001_I6",
+          "predicted_phase_class": "STG_Falsification_Probe",
+          "x_at_pct": 11.0,
+          "xi_nominal": 2.237
+        }
+      ],
+      "ingot_x_grid": [
+        0.0,
+        1.5,
+        3.5,
+        5.5,
+        8.5,
+        11.0
+      ],
+      "max_preregistered_x6_at_pct": 15.0,
+      "parent_structure": "BCC_beta",
+      "recommended_heat_treatment": "Vacuum arc-melt (5x remelt under Ti-gettered Ar) -> homogenize 1273 K / 6 h in Ta-wrapped quartz ampoule -> ice-WQ (keep uniform CR/time-to-test across all 6 ingots).",
+      "replaced_species": "Ti",
+      "scientific_role": "Zero-shot prospective LOFO test on unseen Beta-Ti family with 100% continuous BCC solid solubility (eliminating intermetallic precipitation risk).",
+      "series_name": "Ti78-xNb22Mox",
+      "solubility_watch": "Continuous BCC solid solution across x=0..15 at.% Mo (preregistered max shifted x6=15.0 at.%); Stage-0 host check required (verify Ms_host_exp, Af<=440 K, O<0.2 at.%, athermal omega via XRD/TEM).",
+      "xc_prediction": {
+        "conditional_Ms_sensitivity_at_pct_per_K": 0.014464,
+        "conditional_formula_rule": "xc_cond_at_pct = 0.014464 * Ms_host_exp_K",
+        "empirical_q90_high_at_pct": 7.98,
+        "empirical_q90_low_at_pct": 1.86,
+        "ensemble_lofo_rmse_at_pct": 2.214,
+        "ensemble_mean_at_pct": 4.918,
+        "individual_laws_at_pct": {
+          "Eshelby_Homologous_Potency": 4.753,
+          "Eshelby_Homologous_Size": 4.08,
+          "Eshelby_Ms_Potency": 5.92
+        },
+        "model_fold_dispersion_sd_at_pct": 0.78
+      }
+    },
+    {
+      "T0_expectation": {
+        "estimated_T0_at_xc_K": 163.1,
+        "expected_T0_window_K": [
+          125.7,
+          255.1
+        ],
+        "recommended_dma_scan_K": [
+          100.0,
+          450.0
+        ]
+      },
+      "alloy_family": "Beta-Ti",
+      "alloy_system": "Ti-Nb-Fe",
+      "blind_id": "BLD_002",
+      "descriptors": {
+        "defect_potency_proxy": 0.25237,
+        "dopant_G_rel_mismatch": 0.86364,
+        "dopant_ea_abs_diff": 4.0,
+        "dopant_r_rel_mismatch": 0.15116,
+        "eshelby_potency_GPa": 10.7712,
+        "eshelby_r_GPa": 6.4516,
+        "host_G_mean_GPa": 42.68,
+        "host_Ms_over_Tm": 0.16045,
+        "host_Tm_mean_K": 2118.98,
+        "host_chi_mean": 1.5532,
+        "host_delta_r": 0.0094
+      },
+      "dopant_species": "Fe",
+      "extrapolation_type": "unseen_alloy_family_high_potency",
+      "falsifiability_check": {
+        "adjacent_interval_verdicts": [
+          {
+            "interval": [
+              0.0,
+              1.0
+            ],
+            "nominal_verdict": "left_censored_bisect_x1_over_2"
+          },
+          {
+            "interval": [
+              1.0,
+              2.5
+            ],
+            "nominal_verdict": "strong_confirmation"
+          },
+          {
+            "interval": [
+              2.5,
+              4.0
+            ],
+            "nominal_verdict": "strong_confirmation"
+          },
+          {
+            "interval": [
+              4.0,
+              7.0
+            ],
+            "nominal_verdict": "strong_confirmation"
+          },
+          {
+            "interval": [
+              7.0,
+              9.5
+            ],
+            "nominal_verdict": "high_side_falsification"
+          }
+        ],
+        "approx_display_max_host_Ms_nominal_grid_K": 371.59,
+        "approx_display_note": "Informative 2-decimal display only; authoritative Stage-0 gating ALWAYS evaluates exact x_5 > kappa_frozen * Ms_host_exp + 3.058 + 0.30 via evaluate_stage0_gate().",
+        "eds_composition_margin_at_pct": 0.3,
+        "left_censored_x1_falsifies": false,
+        "max_preregistered_x6_at_pct": 12.0,
+        "right_censored_all_mt_falsifies": true,
+        "top_interval_lower_at_pct": 7.0,
+        "top_interval_strictly_exceeds_xc_plus_q90_plus_margin": true,
+        "x_max_at_pct": 9.5
+      },
+      "host_Ms_nominal_K": 340.0,
+      "host_Ms_nominal_basis": "Identical Ti78Nb22 host to BLD_001 (enabling paired same-host Mo vs Fe potency contrast); re-anchored to measured x=0 DSC Ms_host_exp.",
+      "host_formula": "Ti78Nb22",
+      "ingot_matrix": [
+        {
+          "composition_features": {
+            "B_mean_GPa": 123.2,
+            "G_mean_GPa": 42.68,
+            "H_mix_coverage": 1.0,
+            "H_mix_kJ_mol": 1.3728,
+            "Omega_param": 6.7622,
+            "S_mix_R": 0.5269,
+            "Tm_mean_K": 2118.98,
+            "chi_mean": 1.5532,
+            "delta_G": 0.0582,
+            "delta_chi": 0.0249,
+            "delta_r": 0.0094,
+            "ea_mean": 4.22,
+            "ea_std": 0.4142,
+            "mass_mean_u": 57.7788,
+            "n_elements": 2.0,
+            "r_mean_pm": 145.474
+          },
+          "expected_signature": "First-order DSC MT peak + freq-indep DMA E' dip; measures Ms_host_exp for conditional xc_cond.",
+          "formula_raw": "Ti78Nb22",
+          "ingot_id": "BLD_002_I1",
+          "predicted_phase_class": "Host_MT",
+          "x_at_pct": 0.0,
+          "xi_nominal": 0.0
+        },
+        {
+          "composition_features": {
+            "B_mean_GPa": 123.8,
+            "G_mean_GPa": 43.06,
+            "H_mix_coverage": 1.0,
+            "H_mix_kJ_mol": 0.6908,
+            "Omega_param": 14.7937,
+            "S_mix_R": 0.5804,
+            "Tm_mean_K": 2117.68,
+            "chi_mean": 1.5561,
+            "delta_G": 0.1076,
+            "delta_chi": 0.0371,
+            "delta_r": 0.0174,
+            "ea_mean": 4.26,
+            "ea_std": 0.5589,
+            "mass_mean_u": 57.8586,
+            "n_elements": 3.0,
+            "r_mean_pm": 145.253
+          },
+          "expected_signature": "Distinct first-order DSC MT peak (depressed relative to x=0) and freq-indep DMA anomaly.",
+          "formula_raw": "Ti77Nb22Fe1",
+          "ingot_id": "BLD_002_I2",
+          "predicted_phase_class": "MT",
+          "x_at_pct": 1.0,
+          "xi_nominal": 0.3
+        },
+        {
+          "composition_features": {
+            "B_mean_GPa": 124.7,
+            "G_mean_GPa": 43.63,
+            "H_mix_coverage": 1.0,
+            "H_mix_kJ_mol": -0.3067,
+            "Omega_param": 22.4292,
+            "S_mix_R": 0.6375,
+            "Tm_mean_K": 2115.73,
+            "chi_mean": 1.5605,
+            "delta_G": 0.1518,
+            "delta_chi": 0.0498,
+            "delta_r": 0.0249,
+            "ea_mean": 4.32,
+            "ea_std": 0.7194,
+            "mass_mean_u": 57.9783,
+            "n_elements": 3.0,
+            "r_mean_pm": 144.9215
+          },
+          "expected_signature": "Weakened/broadened MT peak or incipient STG crossover.",
+          "formula_raw": "Ti75.5Nb22Fe2.5",
+          "ingot_id": "BLD_002_I3",
+          "predicted_phase_class": "MT_or_Crossover",
+          "x_at_pct": 2.5,
+          "xi_nominal": 0.75
+        },
+        {
+          "composition_features": {
+            "B_mean_GPa": 125.6,
+            "G_mean_GPa": 44.2,
+            "H_mix_coverage": 1.0,
+            "H_mix_kJ_mol": -1.2736,
+            "Omega_param": 9.4482,
+            "S_mix_R": 0.6847,
+            "Tm_mean_K": 2113.78,
+            "chi_mean": 1.5648,
+            "delta_G": 0.1833,
+            "delta_chi": 0.0595,
+            "delta_r": 0.0304,
+            "ea_mean": 4.38,
+            "ea_std": 0.8459,
+            "mass_mean_u": 58.098,
+            "n_elements": 3.0,
+            "r_mean_pm": 144.59
+          },
+          "expected_signature": "Near-critical M/STG boundary: suppressed DSC peak; emergence of VF DMA dispersion.",
+          "formula_raw": "Ti74Nb22Fe4",
+          "ingot_id": "BLD_002_I4",
+          "predicted_phase_class": "Boundary_Crossover_or_STG",
+          "x_at_pct": 4.0,
+          "xi_nominal": 1.2
+        },
+        {
+          "composition_features": {
+            "B_mean_GPa": 127.4,
+            "G_mean_GPa": 45.34,
+            "H_mix_coverage": 1.0,
+            "H_mix_kJ_mol": -3.1156,
+            "Omega_param": 4.2929,
+            "S_mix_R": 0.7624,
+            "Tm_mean_K": 2109.88,
+            "chi_mean": 1.5735,
+            "delta_G": 0.2284,
+            "delta_chi": 0.0745,
+            "delta_r": 0.0389,
+            "ea_mean": 4.5,
+            "ea_std": 1.044,
+            "mass_mean_u": 58.3374,
+            "n_elements": 3.0,
+            "r_mean_pm": 143.927
+          },
+          "expected_signature": "High-x falsification probe (> kappa*Ms_nom + 3.058 + 0.30): expected pure STG; contributes to high-side bracketed or right-censored falsification ONLY when no lower-x primary MT->VF-STG crossing has occurred (see Section 4 non-monotonic MT re-entry precedence).",
+          "formula_raw": "Ti71Nb22Fe7",
+          "ingot_id": "BLD_002_I5",
+          "predicted_phase_class": "STG_Falsification_Probe",
+          "x_at_pct": 7.0,
+          "xi_nominal": 2.101
+        },
+        {
+          "composition_features": {
+            "B_mean_GPa": 128.9,
+            "G_mean_GPa": 46.29,
+            "H_mix_coverage": 1.0,
+            "H_mix_kJ_mol": -4.5571,
+            "Omega_param": 3.1359,
+            "S_mix_R": 0.8159,
+            "Tm_mean_K": 2106.63,
+            "chi_mean": 1.5808,
+            "delta_G": 0.2555,
+            "delta_chi": 0.0844,
+            "delta_r": 0.0446,
+            "ea_mean": 4.6,
+            "ea_std": 1.1747,
+            "mass_mean_u": 58.5369,
+            "n_elements": 3.0,
+            "r_mean_pm": 143.3745
+          },
+          "expected_signature": "High-x falsification probe (> kappa*Ms_nom + 3.058 + 0.30): expected pure STG; contributes to high-side bracketed or right-censored falsification ONLY when no lower-x primary MT->VF-STG crossing has occurred (see Section 4 non-monotonic MT re-entry precedence).",
+          "formula_raw": "Ti68.5Nb22Fe9.5",
+          "ingot_id": "BLD_002_I6",
+          "predicted_phase_class": "STG_Falsification_Probe",
+          "x_at_pct": 9.5,
+          "xi_nominal": 2.851
+        }
+      ],
+      "ingot_x_grid": [
+        0.0,
+        1.0,
+        2.5,
+        4.0,
+        7.0,
+        9.5
+      ],
+      "max_preregistered_x6_at_pct": 12.0,
+      "parent_structure": "BCC_beta",
+      "recommended_heat_treatment": "Vacuum arc-melt (5x remelt under Ti-gettered Ar) -> homogenize 1273 K / 6 h in Ta-wrapped quartz ampoule -> ice-WQ (identical schedule to BLD_001).",
+      "replaced_species": "Ti",
+      "scientific_role": "Zero-shot prospective LOFO test on unseen Beta-Ti family with larger atomic-size & modulus misfit (Fe vs Mo contrast on identical Ti78Nb22 host).",
+      "series_name": "Ti78-xNb22Fex",
+      "solubility_watch": "Complete BCC solubility at 1273 K across x=0..12 at.% Fe (preregistered max shifted x6=12.0 at.%); Stage-0 host check shared with BLD_001; fix quench-to-DMA wait time (<24 h) to prevent RT omega aging.",
+      "xc_prediction": {
+        "conditional_Ms_sensitivity_at_pct_per_K": 0.009801,
+        "conditional_formula_rule": "xc_cond_at_pct = 0.009801 * Ms_host_exp_K",
+        "empirical_q90_high_at_pct": 6.39,
+        "empirical_q90_low_at_pct": 0.27,
+        "ensemble_lofo_rmse_at_pct": 2.214,
+        "ensemble_mean_at_pct": 3.333,
+        "individual_laws_at_pct": {
+          "Eshelby_Homologous_Potency": 3.281,
+          "Eshelby_Homologous_Size": 2.931,
+          "Eshelby_Ms_Potency": 3.785
+        },
+        "model_fold_dispersion_sd_at_pct": 0.399
+      }
+    },
+    {
+      "T0_expectation": {
+        "estimated_T0_at_xc_K": 171.8,
+        "expected_T0_window_K": [
+          120.0,
+          201.8
+        ],
+        "recommended_dma_scan_K": [
+          100.0,
+          450.0
+        ]
+      },
+      "alloy_family": "Ti-Ni-X",
+      "alloy_system": "Ti-Zr-Ni-Fe",
+      "blind_id": "BLD_003",
+      "descriptors": {
+        "defect_potency_proxy": 0.1004,
+        "dopant_G_rel_mismatch": 0.07895,
+        "dopant_ea_abs_diff": 2.0,
+        "dopant_r_rel_mismatch": 0.00401,
+        "eshelby_potency_GPa": 5.9356,
+        "eshelby_r_GPa": 0.2372,
+        "host_G_mean_GPa": 59.12,
+        "host_Ms_over_Tm": 0.20276,
+        "host_Tm_mean_K": 1849.46,
+        "host_chi_mean": 1.7082,
+        "host_delta_r": 0.09138
+      },
+      "dopant_species": "Fe",
+      "extrapolation_type": "elevated_Ms_non_precious_b2",
+      "falsifiability_check": {
+        "adjacent_interval_verdicts": [
+          {
+            "interval": [
+              0.0,
+              2.5
+            ],
+            "nominal_verdict": "left_censored_falsification"
+          },
+          {
+            "interval": [
+              2.5,
+              5.0
+            ],
+            "nominal_verdict": "strong_confirmation"
+          },
+          {
+            "interval": [
+              5.0,
+              7.5
+            ],
+            "nominal_verdict": "strong_confirmation"
+          },
+          {
+            "interval": [
+              7.5,
+              11.0
+            ],
+            "nominal_verdict": "strong_confirmation"
+          },
+          {
+            "interval": [
+              11.0,
+              14.0
+            ],
+            "nominal_verdict": "high_side_falsification"
+          }
+        ],
+        "approx_display_max_host_Ms_nominal_grid_K": 437.79,
+        "approx_display_note": "Informative 2-decimal display only; authoritative Stage-0 gating ALWAYS evaluates exact x_5 > kappa_frozen * Ms_host_exp + 3.058 + 0.30 via evaluate_stage0_gate().",
+        "eds_composition_margin_at_pct": 0.3,
+        "left_censored_x1_falsifies": true,
+        "max_preregistered_x6_at_pct": 14.0,
+        "right_censored_all_mt_falsifies": true,
+        "top_interval_lower_at_pct": 11.0,
+        "top_interval_strictly_exceeds_xc_plus_q90_plus_margin": true,
+        "x_max_at_pct": 14.0
+      },
+      "host_Ms_nominal_K": 375.0,
+      "host_Ms_nominal_basis": "Interpolated B2->B19' Ti(50-z)ZrzNi50 host trend (z=8 at.% Zr -> Ms~370–380 K, Af~410–420 K < 450 K DMA max).",
+      "host_formula": "Ti42Zr8Ni50",
+      "ingot_matrix": [
+        {
+          "composition_features": {
+            "B_mean_GPa": 143.48,
+            "G_mean_GPa": 59.12,
+            "H_mix_coverage": 1.0,
+            "H_mix_kJ_mol": -37.24,
+            "Omega_param": 0.377,
+            "S_mix_R": 0.913,
+            "Tm_mean_K": 1849.46,
+            "chi_mean": 1.7082,
+            "delta_G": 0.2896,
+            "delta_chi": 0.209,
+            "delta_r": 0.0914,
+            "ea_mean": 7.0,
+            "ea_std": 3.0,
+            "mass_mean_u": 56.748,
+            "n_elements": 3.0,
+            "r_mean_pm": 136.528
+          },
+          "expected_signature": "First-order DSC MT peak + freq-indep DMA E' dip; measures Ms_host_exp for conditional xc_cond.",
+          "formula_raw": "Ti42Zr8Ni50",
+          "ingot_id": "BLD_003_I1",
+          "predicted_phase_class": "Host_MT",
+          "x_at_pct": 0.0,
+          "xi_nominal": 0.0
+        },
+        {
+          "composition_features": {
+            "B_mean_GPa": 143.23,
+            "G_mean_GPa": 59.27,
+            "H_mix_coverage": 1.0,
+            "H_mix_kJ_mol": -36.387,
+            "Omega_param": 0.4283,
+            "S_mix_R": 1.0122,
+            "Tm_mean_K": 1851.535,
+            "chi_mean": 1.7062,
+            "delta_G": 0.2917,
+            "delta_chi": 0.2075,
+            "delta_r": 0.0915,
+            "ea_mean": 6.95,
+            "ea_std": 2.9661,
+            "mass_mean_u": 56.677,
+            "n_elements": 4.0,
+            "r_mean_pm": 136.5155
+          },
+          "expected_signature": "Distinct first-order DSC MT peak (depressed relative to x=0) and freq-indep DMA anomaly.",
+          "formula_raw": "Ti42Zr8Ni47.5Fe2.5",
+          "ingot_id": "BLD_003_I2",
+          "predicted_phase_class": "MT",
+          "x_at_pct": 2.5,
+          "xi_nominal": 0.382
+        },
+        {
+          "composition_features": {
+            "B_mean_GPa": 142.98,
+            "G_mean_GPa": 59.42,
+            "H_mix_coverage": 1.0,
+            "H_mix_kJ_mol": -35.524,
+            "Omega_param": 0.4666,
+            "S_mix_R": 1.0755,
+            "Tm_mean_K": 1853.61,
+            "chi_mean": 1.7042,
+            "delta_G": 0.2939,
+            "delta_chi": 0.2059,
+            "delta_r": 0.0916,
+            "ea_mean": 6.9,
+            "ea_std": 2.9309,
+            "mass_mean_u": 56.606,
+            "n_elements": 4.0,
+            "r_mean_pm": 136.503
+          },
+          "expected_signature": "Weakened/broadened MT peak or incipient STG crossover.",
+          "formula_raw": "Ti42Zr8Ni45Fe5",
+          "ingot_id": "BLD_003_I3",
+          "predicted_phase_class": "MT_or_Crossover",
+          "x_at_pct": 5.0,
+          "xi_nominal": 0.764
+        },
+        {
+          "composition_features": {
+            "B_mean_GPa": 142.73,
+            "G_mean_GPa": 59.57,
+            "H_mix_coverage": 1.0,
+            "H_mix_kJ_mol": -34.651,
+            "Omega_param": 0.5006,
+            "S_mix_R": 1.1243,
+            "Tm_mean_K": 1855.685,
+            "chi_mean": 1.7022,
+            "delta_G": 0.2959,
+            "delta_chi": 0.2042,
+            "delta_r": 0.0917,
+            "ea_mean": 6.85,
+            "ea_std": 2.8944,
+            "mass_mean_u": 56.535,
+            "n_elements": 4.0,
+            "r_mean_pm": 136.4905
+          },
+          "expected_signature": "Near-critical M/STG boundary: suppressed DSC peak; emergence of VF DMA dispersion.",
+          "formula_raw": "Ti42Zr8Ni42.5Fe7.5",
+          "ingot_id": "BLD_003_I4",
+          "predicted_phase_class": "Boundary_Crossover_or_STG",
+          "x_at_pct": 7.5,
+          "xi_nominal": 1.146
+        },
+        {
+          "composition_features": {
+            "B_mean_GPa": 142.38,
+            "G_mean_GPa": 59.78,
+            "H_mix_coverage": 1.0,
+            "H_mix_kJ_mol": -33.412,
+            "Omega_param": 0.5441,
+            "S_mix_R": 1.1764,
+            "Tm_mean_K": 1858.59,
+            "chi_mean": 1.6994,
+            "delta_G": 0.2987,
+            "delta_chi": 0.2019,
+            "delta_r": 0.0918,
+            "ea_mean": 6.78,
+            "ea_std": 2.8411,
+            "mass_mean_u": 56.4356,
+            "n_elements": 4.0,
+            "r_mean_pm": 136.473
+          },
+          "expected_signature": "High-x falsification probe (> kappa*Ms_nom + 3.058 + 0.30): expected pure STG; contributes to high-side bracketed or right-censored falsification ONLY when no lower-x primary MT->VF-STG crossing has occurred (see Section 4 non-monotonic MT re-entry precedence).",
+          "formula_raw": "Ti42Zr8Ni39Fe11",
+          "ingot_id": "BLD_003_I5",
+          "predicted_phase_class": "STG_Falsification_Probe",
+          "x_at_pct": 11.0,
+          "xi_nominal": 1.68
+        },
+        {
+          "composition_features": {
+            "B_mean_GPa": 142.08,
+            "G_mean_GPa": 59.96,
+            "H_mix_coverage": 1.0,
+            "H_mix_kJ_mol": -32.3344,
+            "Omega_param": 0.5788,
+            "S_mix_R": 1.2095,
+            "Tm_mean_K": 1861.08,
+            "chi_mean": 1.697,
+            "delta_G": 0.301,
+            "delta_chi": 0.1998,
+            "delta_r": 0.0919,
+            "ea_mean": 6.72,
+            "ea_std": 2.7931,
+            "mass_mean_u": 56.3504,
+            "n_elements": 4.0,
+            "r_mean_pm": 136.458
+          },
+          "expected_signature": "High-x falsification probe (> kappa*Ms_nom + 3.058 + 0.30): expected pure STG; contributes to high-side bracketed or right-censored falsification ONLY when no lower-x primary MT->VF-STG crossing has occurred (see Section 4 non-monotonic MT re-entry precedence).",
+          "formula_raw": "Ti42Zr8Ni36Fe14",
+          "ingot_id": "BLD_003_I6",
+          "predicted_phase_class": "STG_Falsification_Probe",
+          "x_at_pct": 14.0,
+          "xi_nominal": 2.139
+        }
+      ],
+      "ingot_x_grid": [
+        0.0,
+        2.5,
+        5.0,
+        7.5,
+        11.0,
+        14.0
+      ],
+      "max_preregistered_x6_at_pct": 14.0,
+      "parent_structure": "B2",
+      "recommended_heat_treatment": "Vacuum arc-melt (4x remelt) -> homogenize 1273 K / 24 h -> solution-treat 1273 K / 1 h -> ice-WQ.",
+      "replaced_species": "Ni",
+      "scientific_role": "Tests elevated-Ms (~375 K) B2 scaling without precious Pd/Pt/Au while keeping Af (~415 K) safely below the 450 K DMA ceiling.",
+      "series_name": "Ti42Zr8Ni50-xFex",
+      "solubility_watch": "Verify matrix Fe/Zr composition by EDS and confirm <5 vol.% (Ti,Zr)2Ni secondary phase via SEM/XRD across x=0..14 at.% Fe (hard preregistered ceiling x6<=14.0 at.%; deterministic No-Go if shift exceeds 14.0).",
+      "xc_prediction": {
+        "conditional_Ms_sensitivity_at_pct_per_K": 0.017456,
+        "conditional_formula_rule": "xc_cond_at_pct = 0.017456 * Ms_host_exp_K",
+        "empirical_q90_high_at_pct": 9.6,
+        "empirical_q90_low_at_pct": 3.49,
+        "ensemble_lofo_rmse_at_pct": 2.214,
+        "ensemble_mean_at_pct": 6.546,
+        "individual_laws_at_pct": {
+          "Eshelby_Homologous_Potency": 5.931,
+          "Eshelby_Homologous_Size": 7.28,
+          "Eshelby_Ms_Potency": 6.426
+        },
+        "model_fold_dispersion_sd_at_pct": 0.604
+      }
+    },
+    {
+      "T0_expectation": {
+        "estimated_T0_at_xc_K": 261.4,
+        "expected_T0_window_K": [
+          227.7,
+          326.6
+        ],
+        "recommended_dma_scan_K": [
+          100.0,
+          450.0
+        ]
+      },
+      "alloy_family": "Heusler-NiFeGa",
+      "alloy_system": "Ni-Cu-Fe-Ga",
+      "blind_id": "BLD_004",
+      "descriptors": {
+        "defect_potency_proxy": 0.05622,
+        "dopant_G_rel_mismatch": 0.36842,
+        "dopant_ea_abs_diff": 1.0,
+        "dopant_r_rel_mismatch": 0.02568,
+        "eshelby_potency_GPa": 3.7414,
+        "eshelby_r_GPa": 1.7091,
+        "host_G_mean_GPa": 66.55,
+        "host_Ms_over_Tm": 0.20984,
+        "host_Tm_mean_K": 1358.16,
+        "host_chi_mean": 1.8686,
+        "host_delta_r": 0.03774
+      },
+      "dopant_species": "Cu",
+      "extrapolation_type": "underrepresented_heusler_near_rt",
+      "falsifiability_check": {
+        "adjacent_interval_verdicts": [
+          {
+            "interval": [
+              0.0,
+              2.5
+            ],
+            "nominal_verdict": "left_censored_falsification"
+          },
+          {
+            "interval": [
+              2.5,
+              5.0
+            ],
+            "nominal_verdict": "strong_confirmation"
+          },
+          {
+            "interval": [
+              5.0,
+              7.5
+            ],
+            "nominal_verdict": "strong_confirmation"
+          },
+          {
+            "interval": [
+              7.5,
+              11.0
+            ],
+            "nominal_verdict": "strong_confirmation"
+          },
+          {
+            "interval": [
+              11.0,
+              14.0
+            ],
+            "nominal_verdict": "high_side_falsification"
+          }
+        ],
+        "approx_display_max_host_Ms_nominal_grid_K": 323.03,
+        "approx_display_note": "Informative 2-decimal display only; authoritative Stage-0 gating ALWAYS evaluates exact x_5 > kappa_frozen * Ms_host_exp + 3.058 + 0.30 via evaluate_stage0_gate().",
+        "eds_composition_margin_at_pct": 0.3,
+        "left_censored_x1_falsifies": true,
+        "max_preregistered_x6_at_pct": 14.0,
+        "right_censored_all_mt_falsifies": true,
+        "top_interval_lower_at_pct": 11.0,
+        "top_interval_strictly_exceeds_xc_plus_q90_plus_margin": true,
+        "x_max_at_pct": 14.0
+      },
+      "host_Ms_nominal_K": 285.0,
+      "host_Ms_nominal_basis": "Curated SRC_0137 / XC_025 host Ni55Fe18Ga27 Ms=284.9 K (slow-cooled reference; MUST re-anchor to ice-WQ x=0 ingot Ms_host_exp).",
+      "host_formula": "Ni55Fe18Ga27",
+      "ingot_matrix": [
+        {
+          "composition_features": {
+            "B_mean_GPa": 144.72,
+            "G_mean_GPa": 66.55,
+            "H_mix_coverage": 1.0,
+            "H_mix_kJ_mol": -10.0908,
+            "Omega_param": 1.109,
+            "S_mix_R": 0.991,
+            "Tm_mean_K": 1358.163,
+            "chi_mean": 1.8686,
+            "delta_G": 0.2721,
+            "delta_chi": 0.0462,
+            "delta_r": 0.0377,
+            "ea_mean": 7.75,
+            "ea_std": 2.9812,
+            "mass_mean_u": 61.1569,
+            "n_elements": 3.0,
+            "r_mean_pm": 127.399
+          },
+          "expected_signature": "First-order DSC MT peak + freq-indep DMA E' dip; measures Ms_host_exp for conditional xc_cond.",
+          "formula_raw": "Ni55Fe18Ga27",
+          "ingot_id": "BLD_004_I1",
+          "predicted_phase_class": "Host_MT",
+          "x_at_pct": 0.0,
+          "xi_nominal": 0.0
+        },
+        {
+          "composition_features": {
+            "B_mean_GPa": 143.72,
+            "G_mean_GPa": 65.85,
+            "H_mix_coverage": 1.0,
+            "H_mix_kJ_mol": -9.1788,
+            "Omega_param": 1.3351,
+            "S_mix_R": 1.0927,
+            "Tm_mean_K": 1348.908,
+            "chi_mean": 1.8684,
+            "delta_G": 0.2774,
+            "delta_chi": 0.046,
+            "delta_r": 0.0376,
+            "ea_mean": 7.775,
+            "ea_std": 3.0041,
+            "mass_mean_u": 61.2784,
+            "n_elements": 4.0,
+            "r_mean_pm": 127.479
+          },
+          "expected_signature": "Distinct first-order DSC MT peak (depressed relative to x=0) and freq-indep DMA anomaly.",
+          "formula_raw": "Ni52.5Fe18Ga27Cu2.5",
+          "ingot_id": "BLD_004_I2",
+          "predicted_phase_class": "MT",
+          "x_at_pct": 2.5,
+          "xi_nominal": 0.371
+        },
+        {
+          "composition_features": {
+            "B_mean_GPa": 142.72,
+            "G_mean_GPa": 65.15,
+            "H_mix_coverage": 1.0,
+            "H_mix_kJ_mol": -8.2868,
+            "Omega_param": 1.5572,
+            "S_mix_R": 1.1585,
+            "Tm_mean_K": 1339.653,
+            "chi_mean": 1.8681,
+            "delta_G": 0.2825,
+            "delta_chi": 0.0458,
+            "delta_r": 0.0374,
+            "ea_mean": 7.8,
+            "ea_std": 3.0265,
+            "mass_mean_u": 61.3999,
+            "n_elements": 4.0,
+            "r_mean_pm": 127.559
+          },
+          "expected_signature": "Weakened/broadened MT peak or incipient STG crossover.",
+          "formula_raw": "Ni50Fe18Ga27Cu5",
+          "ingot_id": "BLD_004_I3",
+          "predicted_phase_class": "MT_or_Crossover",
+          "x_at_pct": 5.0,
+          "xi_nominal": 0.742
+        },
+        {
+          "composition_features": {
+            "B_mean_GPa": 141.72,
+            "G_mean_GPa": 64.45,
+            "H_mix_coverage": 1.0,
+            "H_mix_kJ_mol": -7.4148,
+            "Omega_param": 1.8052,
+            "S_mix_R": 1.2101,
+            "Tm_mean_K": 1330.398,
+            "chi_mean": 1.8679,
+            "delta_G": 0.2872,
+            "delta_chi": 0.0456,
+            "delta_r": 0.0372,
+            "ea_mean": 7.825,
+            "ea_std": 3.0487,
+            "mass_mean_u": 61.5214,
+            "n_elements": 4.0,
+            "r_mean_pm": 127.639
+          },
+          "expected_signature": "Near-critical M/STG boundary: suppressed DSC peak; emergence of VF DMA dispersion.",
+          "formula_raw": "Ni47.5Fe18Ga27Cu7.5",
+          "ingot_id": "BLD_004_I4",
+          "predicted_phase_class": "Boundary_Crossover_or_STG",
+          "x_at_pct": 7.5,
+          "xi_nominal": 1.112
+        },
+        {
+          "composition_features": {
+            "B_mean_GPa": 140.32,
+            "G_mean_GPa": 63.47,
+            "H_mix_coverage": 1.0,
+            "H_mix_kJ_mol": -6.2276,
+            "Omega_param": 2.2272,
+            "S_mix_R": 1.2662,
+            "Tm_mean_K": 1317.441,
+            "chi_mean": 1.8675,
+            "delta_G": 0.2932,
+            "delta_chi": 0.0454,
+            "delta_r": 0.0368,
+            "ea_mean": 7.86,
+            "ea_std": 3.079,
+            "mass_mean_u": 61.6915,
+            "n_elements": 4.0,
+            "r_mean_pm": 127.751
+          },
+          "expected_signature": "High-x falsification probe (> kappa*Ms_nom + 3.058 + 0.30): expected pure STG; contributes to high-side bracketed or right-censored falsification ONLY when no lower-x primary MT->VF-STG crossing has occurred (see Section 4 non-monotonic MT re-entry precedence).",
+          "formula_raw": "Ni44Fe18Ga27Cu11",
+          "ingot_id": "BLD_004_I5",
+          "predicted_phase_class": "STG_Falsification_Probe",
+          "x_at_pct": 11.0,
+          "xi_nominal": 1.631
+        },
+        {
+          "composition_features": {
+            "B_mean_GPa": 139.12,
+            "G_mean_GPa": 62.63,
+            "H_mix_coverage": 1.0,
+            "H_mix_kJ_mol": -5.2412,
+            "Omega_param": 2.7002,
+            "S_mix_R": 1.303,
+            "Tm_mean_K": 1306.335,
+            "chi_mean": 1.8672,
+            "delta_G": 0.2979,
+            "delta_chi": 0.0451,
+            "delta_r": 0.0366,
+            "ea_mean": 7.89,
+            "ea_std": 3.1045,
+            "mass_mean_u": 61.8373,
+            "n_elements": 4.0,
+            "r_mean_pm": 127.847
+          },
+          "expected_signature": "High-x falsification probe (> kappa*Ms_nom + 3.058 + 0.30): expected pure STG; contributes to high-side bracketed or right-censored falsification ONLY when no lower-x primary MT->VF-STG crossing has occurred (see Section 4 non-monotonic MT re-entry precedence).",
+          "formula_raw": "Ni41Fe18Ga27Cu14",
+          "ingot_id": "BLD_004_I6",
+          "predicted_phase_class": "STG_Falsification_Probe",
+          "x_at_pct": 14.0,
+          "xi_nominal": 2.076
+        }
+      ],
+      "ingot_x_grid": [
+        0.0,
+        2.5,
+        5.0,
+        7.5,
+        11.0,
+        14.0
+      ],
+      "max_preregistered_x6_at_pct": 14.0,
+      "parent_structure": "L21",
+      "recommended_heat_treatment": "Vacuum arc-melt (4x remelt) -> anneal 1273 K / 24 h -> ice-WQ across all 6 ingots (rapid quench suppresses fcc gamma phase).",
+      "replaced_species": "Ni",
+      "scientific_role": "Extends sparse ferromagnetic Heusler-NiFeGa family (only 2 curated series) with near-RT T0 (~230–300 K).",
+      "series_name": "Ni55-xCuxFe18Ga27",
+      "solubility_watch": "Verify single-phase L21/B2 matrix (<5 vol.% fcc gamma phase) and check L21 ordering reflections by XRD/SEM across x=0..14 at.% Cu (hard preregistered ceiling x6<=14.0 at.%; deterministic No-Go if shift exceeds 14.0).",
+      "xc_prediction": {
+        "conditional_Ms_sensitivity_at_pct_per_K": 0.023657,
+        "conditional_formula_rule": "xc_cond_at_pct = 0.023657 * Ms_host_exp_K",
+        "empirical_q90_high_at_pct": 9.8,
+        "empirical_q90_low_at_pct": 3.68,
+        "ensemble_lofo_rmse_at_pct": 2.214,
+        "ensemble_mean_at_pct": 6.742,
+        "individual_laws_at_pct": {
+          "Eshelby_Homologous_Potency": 7.628,
+          "Eshelby_Homologous_Size": 6.132,
+          "Eshelby_Ms_Potency": 6.467
+        },
+        "model_fold_dispersion_sd_at_pct": 0.709
+      }
+    }
+  ],
+  "ensemble_lofo_calibration_track1_N27": {
+    "ensemble_oof_mae_at_pct": 1.793,
+    "ensemble_oof_q90_abs_err_at_pct": 3.058,
+    "ensemble_oof_rmse_at_pct": 2.214,
+    "n_series": 27,
+    "size_only_lofo_q90_abs_err_at_pct": 3.306,
+    "strict_nested_outer_coverage_count": 24,
+    "strict_nested_outer_coverage_rate": 0.8889
+  },
+  "frozen_model_parameters_track1_N27": {
+    "Eshelby_Homologous_Potency": {
+      "den_col": "eshelby_potency_GPa",
+      "full_a": 328.558697,
+      "full_c": 5.296952,
+      "lofo_mae_at_pct": 1.968,
+      "lofo_q90_abs_err_at_pct": 3.787,
+      "lofo_rmse_at_pct": 2.368,
+      "num_col": "host_Ms_over_Tm"
+    },
+    "Eshelby_Homologous_Size": {
+      "den_col": "eshelby_r_GPa",
+      "full_a": 231.126954,
+      "full_c": 6.19979,
+      "lofo_mae_at_pct": 1.904,
+      "lofo_q90_abs_err_at_pct": 3.306,
+      "lofo_rmse_at_pct": 2.329,
+      "num_col": "host_Ms_over_Tm"
+    },
+    "Eshelby_Ms_Potency": {
+      "den_col": "eshelby_potency_GPa",
+      "full_a": 0.153658,
+      "full_c": 3.030732,
+      "lofo_mae_at_pct": 1.775,
+      "lofo_q90_abs_err_at_pct": 3.795,
+      "lofo_rmse_at_pct": 2.405,
+      "num_col": "parent_Ms_K"
+    }
+  },
+  "lab_equipment_profile": {
+    "auxiliary_characterization": [
+      "DSC (10 K/min, 450->120 K)",
+      "RT XRD",
+      "SEM/EDS matrix composition & phase fraction"
+    ],
+    "cooling_rate_K_per_min": 2.0,
+    "dma_frequencies_Hz": [
+      0.2,
+      0.5,
+      1.0,
+      2.0,
+      5.0,
+      10.0,
+      20.0
+    ],
+    "dma_max_temp_K": 450.0,
+    "dma_min_temp_K": 100.0
+  },
+  "literature_novelty_audit": {
+    "curated_and_openalex_prior_stg_boundary_hits": 0,
+    "source": "Curated StrainGlassDB (157 source rows / 156 unique DOIs, 469 samples, 30 xc series) + OpenAlex 930-work 'strain glass' literature corpus query"
+  },
+  "preregistered_evaluation_criteria": {
+    "authoritative_reference_function": "src/strainglassdb/blind_scoring.py::score_blind_series",
+    "falsification_tol_at_pct": 3.058,
+    "interval_and_censoring_rules": {
+      "rule_1_validity": "Host fails Stage-0 or Ms_host_exp is missing/non-finite -> immediately return Out_of_Domain with xc_cond=None before evaluating conditional predictions; otherwise m=0 qualified doped ingots or duplicate x_meas with conflicting states / invalid x_meas<=0 -> Out_of_Domain.",
+      "rule_2_left_censored": "If s_(1)==VF_STG (takes strict precedence over any higher-x re-entry): if x_(1) < xc_cond - 3.058 -> Left_Censored_Falsification; else return non-terminal Awaiting_Bisection_Ingot until 1 bisecting ingot at x_1/2 is tested: if failed/Non_VF_NoMT/inverted (x_1/2_meas <= 0 or >= x_(1)) -> Out_of_Domain; if VF_STG with x_1/2_meas < xc_cond - 3.058 -> Left_Censored_Falsification; if VF_STG with x_1/2_meas >= xc_cond - 3.058 -> terminal Left_Censored_UnderResolved; if MacroMT with 0 < x_1/2_meas < x_(1) -> score [x_1/2_meas, x_(1)] via Rules 3-5.",
+      "rule_6_no_vf_stg": "If zero VF_STG occurs across S_doped: if ANY qualified doped ingot is Non_VF_NoMT -> Out_of_Domain; else (all MacroMT) if highest x_(m) > xc_cond + 3.058 -> Right_Censored_Falsification, else Out_of_Domain.",
+      "rules_3_to_5_primary_crossing": "If s_(1)!=VF_STG and lowest-x VF_STG occurs at index j*>=2: if immediately preceding s_(j*-1)==Non_VF_NoMT -> Out_of_Domain (non-adjacent Non_VF_NoMT at indices < j*-1 does not block); else score [x_(j*-1), x_(j*)] exclusively: Rule 3 Strong_Confirmation (overlaps xc_cond +/- 2.214), Rule 4 Consistent (not Rule 3 and overlaps xc_cond +/- 3.058), Rule 5 Bracketed_Falsification (strictly outside xc_cond +/- 3.058)."
+    },
+    "measured_composition_basis": "Operates ONLY on all qualified single-phase doped ingots (x > 0; x = 0 host excluded) completing both Section 3.4 scans (DSC 450->120 K and DMA 450->100 K; no active-signal exclusion of flat scans), sorted by EDS x_meas and classified exhaustively into {MacroMT, VF_STG, Non_VF_NoMT}. Rules 1 and 2 always take strict precedence over Rules 3-6; any primary crossing binds strictly to the lowest-x (first) VF_STG ingot at index j* (ignoring higher-x MT re-entry/oscillations).",
+    "stg_confirmation_criteria": {
+      "dma_min_dispersion_K_0p2_to_20Hz": 3.0,
+      "dsc_latent_heat_threshold_J_per_g": 1.5,
+      "physical_Tg_minus_T0_range_K": [
+        1.0,
+        150.0
+      ],
+      "secondary_phase_max_vol_pct": 5.0,
+      "vf_Ea_positive_required": true,
+      "vf_formula": "omega = omega_0 * exp(-E_a / (k_B * (T_g - T_0)))",
+      "vf_vs_arrhenius_residual_domain": "ln(omega) vs measured T_g(omega) across all 7 frequencies (n=7); AIC = n*ln(RSS/n) + 2*k (k_VF=3 vs k_Arr=2)",
+      "vogel_fulcher_beats_arrhenius_rmse_and_aic_required": true,
+      "vogel_fulcher_min_r2_ln_omega": 0.98
+    },
+    "strong_confirmation_tol_at_pct": 2.214,
+    "verdict_priority_order": [
+      "1. Rule 1: Out_of_Domain (Stage-0 fail / missing host Ms returns xc_cond=None before evaluating xc_cond; or m=0 / duplicate x_meas with conflicting states)",
+      "2. Rule 2: Left_Censored_Branch (if lowest qualified doped ingot s_(1) == VF_STG; returns non-terminal Awaiting_Bisection_Ingot until single x_1/2 ingot is tested)",
+      "3. Rules 3-5: Primary crossing at lowest-x VF_STG index j*>=2 (Out_of_Domain if immediately preceding s_(j*-1)==Non_VF_NoMT; else Strong_Confirmation > Consistent > Bracketed_Falsification on [x_(j*-1), x_(j*)])",
+      "4. Rule 6: Zero VF_STG anywhere -> Out_of_Domain if any qualified doped ingot is Non_VF_NoMT or x_(m) <= xc_cond + 3.058; else Right_Censored_Falsification"
+    ]
+  },
+  "preregistration_utc": "2026-12-02T13:15:11Z",
+  "provenance_checksums_sha256": {
+    "data/curated/samples.csv": "fa8fb862b530a97b19497b5a99646416fda319efbb9e8ec88f755202a3b13cbe",
+    "data/curated/systems_xc.csv": "e1247ac4c6866890888e3f9b7c9276fc62839af377402555abe2db1d169b198b",
+    "src/strainglassdb/blind_scoring.py": "d932c055c578c4426fcc0fafc2f60a71ee5ee6b363b63da75da9c0d7b72192cc",
+    "src/strainglassdb/elements.py": "4009388e31ac38a37f59a47c73cdbc2f3188073bbd847e849fc534db3115caad",
+    "src/strainglassdb/featurize.py": "b8552693394bf655d607976c7635feb05a6e7b0448b1efed823000892f9cd526"
+  },
+  "schema_version": "StrainGlassDB-BlindDMA-v2.10",
+  "stage0_host_go_nogo_gate": {
+    "authoritative_precision_basis": "Use exact 6-decimal conditional_Ms_sensitivity_at_pct_per_K (kappa) and 3-decimal falsification_tol_at_pct (Q90=3.058 at.%) / strong_confirmation_tol_at_pct (RMSE=2.214 at.%) from this frozen JSON across nominal checks, Stage-0 gating, Markdown tables, and final unblinded scoring.",
+    "beta_ti_oxygen_max_at_pct": 0.2,
+    "beta_ti_quench_to_dma_max_hours": 24.0,
+    "conditional_grid_verification_rule": "Verify STRICT inequality x_5 > kappa * Ms_host_exp + Q90 + 0.30 prior to melting doped ingots using authoritative frozen JSON precision (guaranteeing x_5_meas > U even at exact -0.30 at.% EDS deviation). If x_5 <= U + 0.30 (where U = kappa * Ms_host_exp + 3.058), deterministically shift [x_5, x_6] to [x_5_new, x_6_new] = [ceil_0.5(U + 0.50), ceil_0.5(U + 0.50) + 3.0] IF AND ONLY IF x_6_new <= max_preregistered_x6_at_pct (BLD_001: 15.0, BLD_002: 12.0, BLD_003: 14.0, BLD_004: 14.0 at.%); otherwise deterministically flag Host_Stage0_GridInsufficient prior to melting doped alloys.",
+    "dma_equipment_ceiling_K": 450.0,
+    "eds_composition_margin_at_pct": 0.3,
+    "failure_disposition": "Flag series as Host_Stage0_OutOfDomain prior to doped synthesis if host fails Ms/Af/single-phase gates; conditional xc_cond is never evaluated without a verified host Ms_host_exp.",
+    "host_Af_max_K": 440.0,
+    "host_Ms_measurable_required": true,
+    "host_secondary_phase_max_vol_pct": 5.0,
+    "required_before_melting_doped_ingots": true
+  },
+  "status": "FROZEN_BLIND_V2_10_AWAITING_STAGE0_HOST_GATE"
+}

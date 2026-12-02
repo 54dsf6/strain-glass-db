@@ -1,0 +1,9 @@
+family,complexity,features,expression,loso_mae,loso_rmse,loso_r2
+ratio_2d,5,"('host_Ms_over_G', 'defect_potency_proxy')",xc_at_pct = 0.1387 * host_Ms_over_G / (defect_potency_proxy + 0.0393),1.761976745803925,2.3770071984789363,0.6338586879757113
+ratio_2d,5,"('host_Ms_over_G', 'eshelby_potency_GPa')",xc_at_pct = 5.906 * host_Ms_over_G / (eshelby_potency_GPa + 0.7738),1.7691115490101925,2.4957445336012887,0.5963657630945276
+ratio_2d,5,"('parent_Ms_K', 'eshelby_potency_GPa')",xc_at_pct = 0.1537 * parent_Ms_K / (eshelby_potency_GPa + 3.031),1.778050740379763,2.3678689805347672,0.6366684797380024
+power_2d,5,"('parent_Ms_K', 'eshelby_potency_GPa')",xc_at_pct = 0.01732 * (parent_Ms_K)^(1.230) * (eshelby_potency_GPa)^(-0.875),1.7938574162204513,2.5936677321994552,0.5640703411749906
+power_2d,5,"('host_Ms_over_G', 'defect_potency_proxy')",xc_at_pct = 0.08121 * (host_Ms_over_G)^(1.221) * (defect_potency_proxy)^(-0.835),1.8335701995225449,2.557809854539142,0.5760406163827273
+power_2d,5,"('host_Ms_over_G', 'eshelby_potency_GPa')",xc_at_pct = 3.777 * (host_Ms_over_G)^(1.024) * (eshelby_potency_GPa)^(-0.873),1.8542366933659569,2.6276818460479396,0.5525615510182418
+power_2d,5,"('parent_Ms_K', 'defect_potency_proxy')",xc_at_pct = 0.0001646 * (parent_Ms_K)^(1.439) * (defect_potency_proxy)^(-0.799),1.9312441679825818,2.6495398532048546,0.5450866810363799
+ratio_2d,5,"('host_Ms_over_Tm', 'eshelby_r_GPa')",xc_at_pct = 231.1 * host_Ms_over_Tm / (eshelby_r_GPa + 6.2),1.933754974637191,2.3129900919033735,0.6533148140825911

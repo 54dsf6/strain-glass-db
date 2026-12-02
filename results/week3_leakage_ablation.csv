@@ -1,0 +1,181 @@
+task,track,model,cv_tier,n_samples,primary_metric_name,primary_metric,secondary_metric_name,secondary_metric,tertiary_metric_name,tertiary_metric
+MT_vs_STG,point_defect,LogisticRegression,Random 5-Fold,266,ROC_AUC,0.6413,Macro_F1,0.5707,BalAcc,0.5724
+MT_vs_STG,point_defect,LogisticRegression,Formula-Grouped,266,ROC_AUC,0.6249,Macro_F1,0.5669,BalAcc,0.5713
+MT_vs_STG,point_defect,LogisticRegression,Leave-One-Source,266,ROC_AUC,0.594,Macro_F1,0.5373,BalAcc,0.5384
+MT_vs_STG,point_defect,LogisticRegression,LOSO (System),266,ROC_AUC,0.5691,Macro_F1,0.5405,BalAcc,0.5406
+MT_vs_STG,point_defect,LogisticRegression,Leave-One-BaseSystem,266,ROC_AUC,0.5711,Macro_F1,0.5161,BalAcc,0.5186
+MT_vs_STG,point_defect,LogisticRegression,LOFO (Family),266,ROC_AUC,0.4223,Macro_F1,0.4157,BalAcc,0.4353
+MT_vs_STG,point_defect,RandomForest,Random 5-Fold,266,ROC_AUC,0.9022,Macro_F1,0.8267,BalAcc,0.8257
+MT_vs_STG,point_defect,RandomForest,Formula-Grouped,266,ROC_AUC,0.9107,Macro_F1,0.8222,BalAcc,0.8202
+MT_vs_STG,point_defect,RandomForest,Leave-One-Source,266,ROC_AUC,0.8245,Macro_F1,0.7038,BalAcc,0.7018
+MT_vs_STG,point_defect,RandomForest,LOSO (System),266,ROC_AUC,0.7846,Macro_F1,0.7154,BalAcc,0.7149
+MT_vs_STG,point_defect,RandomForest,Leave-One-BaseSystem,266,ROC_AUC,0.7477,Macro_F1,0.6831,BalAcc,0.6897
+MT_vs_STG,point_defect,RandomForest,LOFO (Family),266,ROC_AUC,0.4386,Macro_F1,0.4538,BalAcc,0.4539
+MT_vs_STG,point_defect,GradientBoosting,Random 5-Fold,266,ROC_AUC,0.8876,Macro_F1,0.8104,BalAcc,0.8081
+MT_vs_STG,point_defect,GradientBoosting,Formula-Grouped,266,ROC_AUC,0.8957,Macro_F1,0.819,BalAcc,0.818
+MT_vs_STG,point_defect,GradientBoosting,Leave-One-Source,266,ROC_AUC,0.8071,Macro_F1,0.7194,BalAcc,0.7171
+MT_vs_STG,point_defect,GradientBoosting,LOSO (System),266,ROC_AUC,0.7527,Macro_F1,0.6548,BalAcc,0.6535
+MT_vs_STG,point_defect,GradientBoosting,Leave-One-BaseSystem,266,ROC_AUC,0.7191,Macro_F1,0.6553,BalAcc,0.6557
+MT_vs_STG,point_defect,GradientBoosting,LOFO (Family),266,ROC_AUC,0.4473,Macro_F1,0.42,BalAcc,0.4463
+T0_K,point_defect,TrainMean,Random 5-Fold,95,R2,-0.03,MAE_K,48.89,Spearman_r,-0.1714
+T0_K,point_defect,TrainMean,Formula-Grouped,95,R2,-0.0281,MAE_K,49.4,Spearman_r,-0.2243
+T0_K,point_defect,TrainMean,Leave-One-Source,95,R2,-0.0841,MAE_K,50.61,Spearman_r,-0.898
+T0_K,point_defect,TrainMean,LOSO (System),95,R2,-0.0953,MAE_K,51.1,Spearman_r,-0.8618
+T0_K,point_defect,TrainMean,Leave-One-BaseSystem,95,R2,-0.221,MAE_K,54.7,Spearman_r,-0.825
+T0_K,point_defect,TrainMean,LOFO (Family),95,R2,-0.6994,MAE_K,66.35,Spearman_r,-0.7813
+T0_K,point_defect,Ridge,Random 5-Fold,95,R2,-1.6069,MAE_K,45.05,Spearman_r,0.6316
+T0_K,point_defect,Ridge,Formula-Grouped,95,R2,-1.2856,MAE_K,42.66,Spearman_r,0.6107
+T0_K,point_defect,Ridge,Leave-One-Source,95,R2,-0.9972,MAE_K,49.15,Spearman_r,0.3931
+T0_K,point_defect,Ridge,LOSO (System),95,R2,-1.0642,MAE_K,51.5,Spearman_r,0.3579
+T0_K,point_defect,Ridge,Leave-One-BaseSystem,95,R2,-1.2546,MAE_K,58.15,Spearman_r,0.2773
+T0_K,point_defect,Ridge,LOFO (Family),95,R2,-3.7715,MAE_K,104.41,Spearman_r,-0.692
+T0_K,point_defect,RandomForest,Random 5-Fold,95,R2,0.5306,MAE_K,24.29,Spearman_r,0.773
+T0_K,point_defect,RandomForest,Formula-Grouped,95,R2,0.4938,MAE_K,26.5,Spearman_r,0.7554
+T0_K,point_defect,RandomForest,Leave-One-Source,95,R2,0.2789,MAE_K,35.52,Spearman_r,0.5575
+T0_K,point_defect,RandomForest,LOSO (System),95,R2,0.2601,MAE_K,36.0,Spearman_r,0.582
+T0_K,point_defect,RandomForest,Leave-One-BaseSystem,95,R2,-0.0759,MAE_K,47.96,Spearman_r,0.5615
+T0_K,point_defect,RandomForest,LOFO (Family),95,R2,-0.446,MAE_K,57.09,Spearman_r,-0.2223
+T0_K,point_defect,GradientBoosting,Random 5-Fold,95,R2,0.4465,MAE_K,26.38,Spearman_r,0.7301
+T0_K,point_defect,GradientBoosting,Formula-Grouped,95,R2,0.4693,MAE_K,26.29,Spearman_r,0.7487
+T0_K,point_defect,GradientBoosting,Leave-One-Source,95,R2,0.3083,MAE_K,34.81,Spearman_r,0.5872
+T0_K,point_defect,GradientBoosting,LOSO (System),95,R2,0.2434,MAE_K,36.53,Spearman_r,0.5409
+T0_K,point_defect,GradientBoosting,Leave-One-BaseSystem,95,R2,-0.0249,MAE_K,46.28,Spearman_r,0.5288
+T0_K,point_defect,GradientBoosting,LOFO (Family),95,R2,-0.8017,MAE_K,63.26,Spearman_r,-0.5973
+Tg_K,point_defect,TrainMean,Random 5-Fold,81,R2,-0.0288,MAE_K,50.97,Spearman_r,-0.1713
+Tg_K,point_defect,TrainMean,Formula-Grouped,81,R2,-0.012,MAE_K,50.28,Spearman_r,-0.0844
+Tg_K,point_defect,TrainMean,Leave-One-Source,81,R2,-0.0538,MAE_K,51.68,Spearman_r,-0.8207
+Tg_K,point_defect,TrainMean,LOSO (System),81,R2,-0.0987,MAE_K,53.49,Spearman_r,-0.7809
+Tg_K,point_defect,TrainMean,Leave-One-BaseSystem,81,R2,-0.2326,MAE_K,57.76,Spearman_r,-0.7339
+Tg_K,point_defect,TrainMean,LOFO (Family),81,R2,-0.6669,MAE_K,70.35,Spearman_r,-0.6811
+Tg_K,point_defect,Ridge,Random 5-Fold,81,R2,-1.325,MAE_K,49.1,Spearman_r,0.5367
+Tg_K,point_defect,Ridge,Formula-Grouped,81,R2,-1.6135,MAE_K,52.06,Spearman_r,0.4879
+Tg_K,point_defect,Ridge,Leave-One-Source,81,R2,-1.4807,MAE_K,53.31,Spearman_r,0.3219
+Tg_K,point_defect,Ridge,LOSO (System),81,R2,-1.6612,MAE_K,58.96,Spearman_r,0.1689
+Tg_K,point_defect,Ridge,Leave-One-BaseSystem,81,R2,-1.9796,MAE_K,65.72,Spearman_r,0.1234
+Tg_K,point_defect,Ridge,LOFO (Family),81,R2,-10.5612,MAE_K,186.02,Spearman_r,-0.6252
+Tg_K,point_defect,RandomForest,Random 5-Fold,81,R2,0.3803,MAE_K,29.09,Spearman_r,0.7256
+Tg_K,point_defect,RandomForest,Formula-Grouped,81,R2,0.3846,MAE_K,29.77,Spearman_r,0.7299
+Tg_K,point_defect,RandomForest,Leave-One-Source,81,R2,0.2856,MAE_K,34.93,Spearman_r,0.6883
+Tg_K,point_defect,RandomForest,LOSO (System),81,R2,0.2321,MAE_K,37.26,Spearman_r,0.6555
+Tg_K,point_defect,RandomForest,Leave-One-BaseSystem,81,R2,0.1907,MAE_K,40.06,Spearman_r,0.6299
+Tg_K,point_defect,RandomForest,LOFO (Family),81,R2,-1.4855,MAE_K,83.66,Spearman_r,-0.5722
+Tg_K,point_defect,GradientBoosting,Random 5-Fold,81,R2,0.3894,MAE_K,29.66,Spearman_r,0.7215
+Tg_K,point_defect,GradientBoosting,Formula-Grouped,81,R2,0.4633,MAE_K,29.08,Spearman_r,0.7435
+Tg_K,point_defect,GradientBoosting,Leave-One-Source,81,R2,0.3447,MAE_K,35.03,Spearman_r,0.7123
+Tg_K,point_defect,GradientBoosting,LOSO (System),81,R2,0.2788,MAE_K,37.43,Spearman_r,0.6257
+Tg_K,point_defect,GradientBoosting,Leave-One-BaseSystem,81,R2,0.1895,MAE_K,40.36,Spearman_r,0.5932
+Tg_K,point_defect,GradientBoosting,LOFO (Family),81,R2,-1.7969,MAE_K,89.81,Spearman_r,-0.6376
+Ms_K,point_defect,TrainMean,Random 5-Fold,180,R2,-0.0106,MAE_K,72.93,Spearman_r,-0.1357
+Ms_K,point_defect,TrainMean,Formula-Grouped,180,R2,-0.0065,MAE_K,72.68,Spearman_r,-0.0724
+Ms_K,point_defect,TrainMean,Leave-One-Source,180,R2,-0.0549,MAE_K,74.42,Spearman_r,-0.7107
+Ms_K,point_defect,TrainMean,LOSO (System),180,R2,-0.0669,MAE_K,74.78,Spearman_r,-0.6156
+Ms_K,point_defect,TrainMean,Leave-One-BaseSystem,180,R2,-0.0878,MAE_K,75.72,Spearman_r,-0.4565
+Ms_K,point_defect,TrainMean,LOFO (Family),180,R2,-0.1194,MAE_K,78.05,Spearman_r,-0.3767
+Ms_K,point_defect,Ridge,Random 5-Fold,180,R2,-0.0299,MAE_K,66.91,Spearman_r,0.4691
+Ms_K,point_defect,Ridge,Formula-Grouped,180,R2,-0.2234,MAE_K,69.26,Spearman_r,0.4363
+Ms_K,point_defect,Ridge,Leave-One-Source,180,R2,-0.6657,MAE_K,86.38,Spearman_r,0.352
+Ms_K,point_defect,Ridge,LOSO (System),180,R2,-3.0959,MAE_K,117.71,Spearman_r,0.2995
+Ms_K,point_defect,Ridge,Leave-One-BaseSystem,180,R2,-3.3904,MAE_K,124.99,Spearman_r,0.0353
+Ms_K,point_defect,Ridge,LOFO (Family),180,R2,-5.9242,MAE_K,205.94,Spearman_r,-0.1322
+Ms_K,point_defect,RandomForest,Random 5-Fold,180,R2,0.6643,MAE_K,41.65,Spearman_r,0.726
+Ms_K,point_defect,RandomForest,Formula-Grouped,180,R2,0.648,MAE_K,41.94,Spearman_r,0.7108
+Ms_K,point_defect,RandomForest,Leave-One-Source,180,R2,0.2358,MAE_K,66.39,Spearman_r,0.3625
+Ms_K,point_defect,RandomForest,LOSO (System),180,R2,0.074,MAE_K,76.62,Spearman_r,0.319
+Ms_K,point_defect,RandomForest,Leave-One-BaseSystem,180,R2,0.045,MAE_K,76.46,Spearman_r,0.33
+Ms_K,point_defect,RandomForest,LOFO (Family),180,R2,-0.3626,MAE_K,98.29,Spearman_r,0.0728
+Ms_K,point_defect,GradientBoosting,Random 5-Fold,180,R2,0.6909,MAE_K,39.63,Spearman_r,0.7579
+Ms_K,point_defect,GradientBoosting,Formula-Grouped,180,R2,0.707,MAE_K,39.54,Spearman_r,0.749
+Ms_K,point_defect,GradientBoosting,Leave-One-Source,180,R2,0.2443,MAE_K,64.94,Spearman_r,0.3684
+Ms_K,point_defect,GradientBoosting,LOSO (System),180,R2,0.0685,MAE_K,76.2,Spearman_r,0.2886
+Ms_K,point_defect,GradientBoosting,Leave-One-BaseSystem,180,R2,0.0852,MAE_K,73.95,Spearman_r,0.3737
+Ms_K,point_defect,GradientBoosting,LOFO (Family),180,R2,-0.3337,MAE_K,97.05,Spearman_r,0.156
+MT_vs_STG,all,LogisticRegression,Random 5-Fold,381,ROC_AUC,0.6033,Macro_F1,0.5662,BalAcc,0.5842
+MT_vs_STG,all,LogisticRegression,Formula-Grouped,381,ROC_AUC,0.5872,Macro_F1,0.5731,BalAcc,0.5845
+MT_vs_STG,all,LogisticRegression,Leave-One-Source,381,ROC_AUC,0.5744,Macro_F1,0.5511,BalAcc,0.5587
+MT_vs_STG,all,LogisticRegression,LOSO (System),381,ROC_AUC,0.5513,Macro_F1,0.5719,BalAcc,0.5779
+MT_vs_STG,all,LogisticRegression,Leave-One-BaseSystem,381,ROC_AUC,0.5616,Macro_F1,0.5812,BalAcc,0.5835
+MT_vs_STG,all,LogisticRegression,LOFO (Family),381,ROC_AUC,0.4104,Macro_F1,0.4544,BalAcc,0.4853
+MT_vs_STG,all,RandomForest,Random 5-Fold,381,ROC_AUC,0.8356,Macro_F1,0.7607,BalAcc,0.7581
+MT_vs_STG,all,RandomForest,Formula-Grouped,381,ROC_AUC,0.8164,Macro_F1,0.7677,BalAcc,0.7642
+MT_vs_STG,all,RandomForest,Leave-One-Source,381,ROC_AUC,0.7458,Macro_F1,0.6732,BalAcc,0.6723
+MT_vs_STG,all,RandomForest,LOSO (System),381,ROC_AUC,0.7381,Macro_F1,0.6665,BalAcc,0.6654
+MT_vs_STG,all,RandomForest,Leave-One-BaseSystem,381,ROC_AUC,0.7021,Macro_F1,0.6498,BalAcc,0.657
+MT_vs_STG,all,RandomForest,LOFO (Family),381,ROC_AUC,0.4682,Macro_F1,0.4241,BalAcc,0.4346
+MT_vs_STG,all,GradientBoosting,Random 5-Fold,381,ROC_AUC,0.8321,Macro_F1,0.741,BalAcc,0.7372
+MT_vs_STG,all,GradientBoosting,Formula-Grouped,381,ROC_AUC,0.8074,Macro_F1,0.7556,BalAcc,0.7518
+MT_vs_STG,all,GradientBoosting,Leave-One-Source,381,ROC_AUC,0.7351,Macro_F1,0.6924,BalAcc,0.6906
+MT_vs_STG,all,GradientBoosting,LOSO (System),381,ROC_AUC,0.7262,Macro_F1,0.6295,BalAcc,0.6295
+MT_vs_STG,all,GradientBoosting,Leave-One-BaseSystem,381,ROC_AUC,0.683,Macro_F1,0.611,BalAcc,0.6106
+MT_vs_STG,all,GradientBoosting,LOFO (Family),381,ROC_AUC,0.4785,Macro_F1,0.4316,BalAcc,0.4526
+T0_K,all,TrainMean,Random 5-Fold,141,R2,-0.0041,MAE_K,44.7,Spearman_r,-0.0583
+T0_K,all,TrainMean,Formula-Grouped,141,R2,-0.0102,MAE_K,45.05,Spearman_r,-0.1098
+T0_K,all,TrainMean,Leave-One-Source,141,R2,-0.0425,MAE_K,45.68,Spearman_r,-0.8265
+T0_K,all,TrainMean,LOSO (System),141,R2,-0.0478,MAE_K,45.85,Spearman_r,-0.7235
+T0_K,all,TrainMean,Leave-One-BaseSystem,141,R2,-0.1121,MAE_K,47.87,Spearman_r,-0.6543
+T0_K,all,TrainMean,LOFO (Family),141,R2,-0.4407,MAE_K,56.13,Spearman_r,-0.6418
+T0_K,all,Ridge,Random 5-Fold,141,R2,0.1346,MAE_K,38.67,Spearman_r,0.5248
+T0_K,all,Ridge,Formula-Grouped,141,R2,-0.872,MAE_K,48.74,Spearman_r,0.4948
+T0_K,all,Ridge,Leave-One-Source,141,R2,-0.3391,MAE_K,49.17,Spearman_r,0.4031
+T0_K,all,Ridge,LOSO (System),141,R2,-0.3341,MAE_K,50.41,Spearman_r,0.3886
+T0_K,all,Ridge,Leave-One-BaseSystem,141,R2,-0.3517,MAE_K,51.1,Spearman_r,0.4257
+T0_K,all,Ridge,LOFO (Family),141,R2,-1.9753,MAE_K,80.85,Spearman_r,-0.5265
+T0_K,all,RandomForest,Random 5-Fold,141,R2,0.3925,MAE_K,29.93,Spearman_r,0.6495
+T0_K,all,RandomForest,Formula-Grouped,141,R2,0.3889,MAE_K,31.37,Spearman_r,0.6628
+T0_K,all,RandomForest,Leave-One-Source,141,R2,0.2336,MAE_K,37.46,Spearman_r,0.5693
+T0_K,all,RandomForest,LOSO (System),141,R2,0.1209,MAE_K,41.24,Spearman_r,0.5267
+T0_K,all,RandomForest,Leave-One-BaseSystem,141,R2,-0.0807,MAE_K,47.6,Spearman_r,0.4896
+T0_K,all,RandomForest,LOFO (Family),141,R2,-0.796,MAE_K,60.4,Spearman_r,-0.5105
+T0_K,all,GradientBoosting,Random 5-Fold,141,R2,0.396,MAE_K,30.65,Spearman_r,0.6554
+T0_K,all,GradientBoosting,Formula-Grouped,141,R2,0.379,MAE_K,31.52,Spearman_r,0.6715
+T0_K,all,GradientBoosting,Leave-One-Source,141,R2,0.2052,MAE_K,38.69,Spearman_r,0.5336
+T0_K,all,GradientBoosting,LOSO (System),141,R2,0.0768,MAE_K,43.23,Spearman_r,0.4786
+T0_K,all,GradientBoosting,Leave-One-BaseSystem,141,R2,-0.061,MAE_K,48.16,Spearman_r,0.4816
+T0_K,all,GradientBoosting,LOFO (Family),141,R2,-0.7122,MAE_K,58.65,Spearman_r,-0.3724
+Tg_K,all,TrainMean,Random 5-Fold,133,R2,-0.0128,MAE_K,44.19,Spearman_r,-0.0903
+Tg_K,all,TrainMean,Formula-Grouped,133,R2,-0.0108,MAE_K,44.34,Spearman_r,-0.0912
+Tg_K,all,TrainMean,Leave-One-Source,133,R2,-0.0298,MAE_K,44.82,Spearman_r,-0.7522
+Tg_K,all,TrainMean,LOSO (System),133,R2,-0.039,MAE_K,45.12,Spearman_r,-0.5303
+Tg_K,all,TrainMean,Leave-One-BaseSystem,133,R2,-0.0889,MAE_K,46.65,Spearman_r,-0.4468
+Tg_K,all,TrainMean,LOFO (Family),133,R2,-0.3275,MAE_K,52.55,Spearman_r,-0.4215
+Tg_K,all,Ridge,Random 5-Fold,133,R2,-0.8701,MAE_K,50.64,Spearman_r,0.2425
+Tg_K,all,Ridge,Formula-Grouped,133,R2,-0.8455,MAE_K,50.07,Spearman_r,0.2415
+Tg_K,all,Ridge,Leave-One-Source,133,R2,-0.8439,MAE_K,51.64,Spearman_r,0.0928
+Tg_K,all,Ridge,LOSO (System),133,R2,-1.0008,MAE_K,54.29,Spearman_r,0.0688
+Tg_K,all,Ridge,Leave-One-BaseSystem,133,R2,-0.9373,MAE_K,53.28,Spearman_r,0.0521
+Tg_K,all,Ridge,LOFO (Family),133,R2,-3.7764,MAE_K,107.72,Spearman_r,-0.3682
+Tg_K,all,RandomForest,Random 5-Fold,133,R2,0.2924,MAE_K,30.54,Spearman_r,0.6522
+Tg_K,all,RandomForest,Formula-Grouped,133,R2,0.1058,MAE_K,37.85,Spearman_r,0.54
+Tg_K,all,RandomForest,Leave-One-Source,133,R2,0.1667,MAE_K,35.0,Spearman_r,0.548
+Tg_K,all,RandomForest,LOSO (System),133,R2,-0.2208,MAE_K,47.66,Spearman_r,0.3631
+Tg_K,all,RandomForest,Leave-One-BaseSystem,133,R2,-0.1663,MAE_K,47.14,Spearman_r,0.4281
+Tg_K,all,RandomForest,LOFO (Family),133,R2,-1.1725,MAE_K,68.33,Spearman_r,-0.3973
+Tg_K,all,GradientBoosting,Random 5-Fold,133,R2,0.3658,MAE_K,30.58,Spearman_r,0.6774
+Tg_K,all,GradientBoosting,Formula-Grouped,133,R2,0.1333,MAE_K,37.8,Spearman_r,0.5237
+Tg_K,all,GradientBoosting,Leave-One-Source,133,R2,0.1266,MAE_K,37.17,Spearman_r,0.5337
+Tg_K,all,GradientBoosting,LOSO (System),133,R2,-0.2163,MAE_K,48.27,Spearman_r,0.4134
+Tg_K,all,GradientBoosting,Leave-One-BaseSystem,133,R2,-0.1622,MAE_K,47.98,Spearman_r,0.3063
+Tg_K,all,GradientBoosting,LOFO (Family),133,R2,-0.7711,MAE_K,61.5,Spearman_r,-0.2853
+Ms_K,all,TrainMean,Random 5-Fold,257,R2,-0.0073,MAE_K,73.1,Spearman_r,-0.0924
+Ms_K,all,TrainMean,Formula-Grouped,257,R2,-0.016,MAE_K,74.11,Spearman_r,-0.2221
+Ms_K,all,TrainMean,Leave-One-Source,257,R2,-0.0329,MAE_K,74.04,Spearman_r,-0.7342
+Ms_K,all,TrainMean,LOSO (System),257,R2,-0.0374,MAE_K,74.15,Spearman_r,-0.5924
+Ms_K,all,TrainMean,Leave-One-BaseSystem,257,R2,-0.0347,MAE_K,74.16,Spearman_r,-0.2884
+Ms_K,all,TrainMean,LOFO (Family),257,R2,-0.0204,MAE_K,73.64,Spearman_r,-0.1656
+Ms_K,all,Ridge,Random 5-Fold,257,R2,0.233,MAE_K,67.98,Spearman_r,0.381
+Ms_K,all,Ridge,Formula-Grouped,257,R2,-0.3451,MAE_K,75.76,Spearman_r,0.2762
+Ms_K,all,Ridge,Leave-One-Source,257,R2,-0.8045,MAE_K,93.7,Spearman_r,0.2174
+Ms_K,all,Ridge,LOSO (System),257,R2,-1.3971,MAE_K,106.27,Spearman_r,0.1447
+Ms_K,all,Ridge,Leave-One-BaseSystem,257,R2,-1.4539,MAE_K,105.77,Spearman_r,0.143
+Ms_K,all,Ridge,LOFO (Family),257,R2,-1.9317,MAE_K,129.67,Spearman_r,0.0491
+Ms_K,all,RandomForest,Random 5-Fold,257,R2,0.6594,MAE_K,43.72,Spearman_r,0.6931
+Ms_K,all,RandomForest,Formula-Grouped,257,R2,0.5618,MAE_K,50.88,Spearman_r,0.5294
+Ms_K,all,RandomForest,Leave-One-Source,257,R2,0.1924,MAE_K,66.87,Spearman_r,0.3328
+Ms_K,all,RandomForest,LOSO (System),257,R2,0.0404,MAE_K,77.52,Spearman_r,0.2408
+Ms_K,all,RandomForest,Leave-One-BaseSystem,257,R2,0.0233,MAE_K,77.11,Spearman_r,0.2734
+Ms_K,all,RandomForest,LOFO (Family),257,R2,-0.2911,MAE_K,93.42,Spearman_r,0.0366
+Ms_K,all,GradientBoosting,Random 5-Fold,257,R2,0.7047,MAE_K,42.46,Spearman_r,0.7027
+Ms_K,all,GradientBoosting,Formula-Grouped,257,R2,0.5892,MAE_K,48.25,Spearman_r,0.5608
+Ms_K,all,GradientBoosting,Leave-One-Source,257,R2,0.2379,MAE_K,64.95,Spearman_r,0.3291
+Ms_K,all,GradientBoosting,LOSO (System),257,R2,0.0979,MAE_K,76.46,Spearman_r,0.2167
+Ms_K,all,GradientBoosting,Leave-One-BaseSystem,257,R2,0.0604,MAE_K,77.6,Spearman_r,0.2491
+Ms_K,all,GradientBoosting,LOFO (Family),257,R2,-0.2542,MAE_K,92.86,Spearman_r,0.1352

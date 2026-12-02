@@ -1,0 +1,27 @@
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# OS
+.DS_Store
+
+# Copyrighted full-text PDF dumps & local Zotero snapshots (NEVER commit to public repo)
+data/interim/
+data/raw/*.sqlite*
+data/raw/zotero_catalog.csv
+data/raw/extraction_queue.json
+*.pdf
+
+# Internal scratch handoffs, audit transcripts & packaged archives (use GitHub Releases for dist/)
+HANDOFF.md
+results/codex_*.md
+results/smoke_test_report.json
+dist/
+
+# Heavy binary artifacts
+results/models/*.pkl
+results/models/*.joblib

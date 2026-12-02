@@ -1,0 +1,11 @@
+feature,lofo_mean_abs_shap,lofo_shap_spearman,direction
+host_delta_r,0.8722,-0.646,-
+host_G_mean_GPa,0.76,-0.9363,-
+eshelby_potency_GPa,0.5936,-0.896,-
+host_Ms_over_Tm,0.5122,0.76,+
+dopant_G_rel_mismatch,0.4194,-0.7928,-
+parent_Ms_K,0.3361,0.292,+
+eshelby_r_GPa,0.2521,-0.5445,-
+defect_potency_proxy,0.1599,-0.2815,-
+dopant_r_rel_mismatch,0.1319,-0.7356,-
+dopant_ea_abs_diff,0.1129,0.1532,+
