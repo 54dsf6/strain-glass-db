@@ -4,7 +4,7 @@
 
 **English** | [简体中文](README.zh-CN.md) | [Full Manuscript (`npj` format)](paper/manuscript.md)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24755429.svg)](https://doi.org/10.5281/zenodo.24755429)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24755426.svg)](https://doi.org/10.5281/zenodo.24755426)
 [![Python 3.12](https://img.shields.io/badge/python-3.12-3776AB.svg)](https://www.python.org/downloads/)
 [![Code License: MIT](https://img.shields.io/badge/Code-MIT-yellow.svg)](LICENSE)
 [![Data License: CC BY 4.0](https://img.shields.io/badge/Data-CC%20BY%204.0-lightgrey.svg)](LICENSE)
@@ -157,4 +157,4 @@ print(f"Predicted x_c = {xc_ens:.2f} at.% (Empirical Q90 band: [{max(0.2, xc_ens
 
 - **Code** (`src/`, `scripts/`, `tests/`): [MIT License](LICENSE)
 - **Curated Experimental Datasets & Docs** (`data/`, `docs/`, `results/`): [CC BY 4.0](LICENSE)
-- **Citation**: Please cite this repository via [`CITATION.cff`](CITATION.cff) ([DOI: 10.5281/zenodo.24755429](https://doi.org/10.5281/zenodo.24755429)) **and** cite the original primary experimental papers referenced via `doi` in `data/curated/sources.csv`. Literature discovery queries acknowledge [OpenAlex](https://help.openalex.org/).
+- **Citation**: Please cite this repository via [`CITATION.cff`](CITATION.cff) ([DOI: 10.5281/zenodo.24755426](https://doi.org/10.5281/zenodo.24755426)) **and** cite the original primary experimental papers referenced via `doi` in `data/curated/sources.csv`. Literature discovery queries acknowledge [OpenAlex](https://help.openalex.org/).

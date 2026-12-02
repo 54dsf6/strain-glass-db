@@ -4,7 +4,7 @@
 
 [English](README.md) | **简体中文** | [完整技术论文（npj 体例）](paper/manuscript.md)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24755429.svg)](https://doi.org/10.5281/zenodo.24755429)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24755426.svg)](https://doi.org/10.5281/zenodo.24755426)
 [![Python 3.12](https://img.shields.io/badge/python-3.12-3776AB.svg)](https://www.python.org/downloads/)
 [![Code License: MIT](https://img.shields.io/badge/Code-MIT-yellow.svg)](LICENSE)
 [![Data License: CC BY 4.0](https://img.shields.io/badge/Data-CC%20BY%204.0-lightgrey.svg)](LICENSE)
@@ -166,4 +166,4 @@ print(f"预测临界浓度 x_c = {xc_ens:.2f} at.%（经验 Q90 误差带：[{ma
 
 - **源代码**（`src/`, `scripts/`, `tests/`）：[MIT License](LICENSE)
 - **整理实验数据与文档**（`data/`, `docs/`, `results/`）：[CC BY 4.0](LICENSE)
-- **引用声明**：若您的研究使用了 StrainGlassDB 的代码、数据或盲测协议，请通过 [`CITATION.cff`](CITATION.cff)（[DOI: 10.5281/zenodo.24755429](https://doi.org/10.5281/zenodo.24755429)）引用本仓库，**并请同时引用 `data/curated/sources.csv` 中对应 `doi` 的原始实验文献**。文献检索元数据鸣谢 [OpenAlex](https://help.openalex.org/)。
+- **引用声明**：若您的研究使用了 StrainGlassDB 的代码、数据或盲测协议，请通过 [`CITATION.cff`](CITATION.cff)（[DOI: 10.5281/zenodo.24755426](https://doi.org/10.5281/zenodo.24755426)）引用本仓库，**并请同时引用 `data/curated/sources.csv` 中对应 `doi` 的原始实验文献**。文献检索元数据鸣谢 [OpenAlex](https://help.openalex.org/)。
